@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="night"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04121F">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Сварные соединения">
+<title>Схема сварных соединений · ГАЗПРОМ ТРАНСГАЗ ЮГОРСК</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&amp;family=JetBrains+Mono:wght@400;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --gp:#0079C2;--gp-deep:#00549D;--gp-navy:#003A70;--sky:#29ABE2;--ice:#7FC4EF;--sky-soft:#BFE3F8;
+  --ok:#1EA97C;--warn:#F2A93B;--dang:#E14554;--arc:#22D3EE;--weld:#FF9A1F;
+  --bg1:#F3F9FE;--bg2:#E2EEF8;--surf:#FFFFFF;--surf2:#F4F9FD;--surf3:#E9F2FA;
+  --line:#C9DEEF;--line2:#A9C9E2;--txt:#12395F;--mut:#5B7A94;--mut2:#7E97AC;
+  --field:#F4F9FD;--field-b:#BFD8EA;--grid:rgba(0,121,194,.09);
+  --glow1:rgba(41,171,226,.20);--glow2:rgba(0,121,194,.14);--glow3:rgba(127,196,239,.28);
+  --shadow:0 16px 44px -18px rgba(0,58,112,.35);
+  --paper-sh:0 0 0 1px #C9DEEF,0 34px 80px -28px rgba(0,58,112,.45),0 0 80px -40px rgba(41,171,226,.5);
+  --track:#E2EEF8;--thumb1:#0079C2;--thumb2:#00549D;
+  --tg-off:#D7E6F2;--tg-off-b:#B9D2E6;--tg-knob:#8FA9BF;
+  --chip-off:#F4F9FD;--chip-off-t:#48688A;
+  --mini-bg:#FDECEE;--mini-b:#F3B9C0;--mini-t:#C22B3A;
+  --mv-bg:#EAF4FC;--mv-b:#BFD8EA;--mv-t:#0B5E9E;--accent-text:#0079C2;
+  --imp1:#4FA3D6;--imp2:#0F6FA8;
+  --ui:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+  --doc:'Play','Roboto Condensed','Arial Black','Arial Narrow',sans-serif;
+}
+[data-theme="night"]{
+  --bg1:#04121F;--bg2:#071C30;--surf:#0C2740;--surf2:#0A2036;--surf3:#103252;
+  --line:#1E4A73;--line2:#2C5E8C;--txt:#E8F3FB;--mut:#8FB3CC;--mut2:#5E82A0;
+  --field:#0A2036;--field-b:#24537E;--grid:rgba(41,171,226,.10);
+  --glow1:rgba(0,121,194,.30);--glow2:rgba(41,171,226,.14);--glow3:rgba(0,84,157,.34);
+  --shadow:0 18px 50px -18px rgba(0,0,0,.85);
+  --paper-sh:0 0 0 1px rgba(127,196,239,.25),0 40px 90px -30px rgba(0,0,0,.95),0 0 90px -40px rgba(41,171,226,.55);
+  --track:#071C30;--thumb1:#29ABE2;--thumb2:#0079C2;
+  --tg-off:#12314E;--tg-off-b:#24537E;--tg-knob:#5E82A0;
+  --chip-off:#0A2036;--chip-off-t:#9FC1DA;
+  --mini-bg:#3A1520;--mini-b:#6E2836;--mini-t:#FF8B9C;
+  --mv-bg:#0E2E4E;--mv-b:#24537E;--mv-t:#7FC4EF;--accent-text:#29ABE2;
+  --imp1:#2E86BE;--imp2:#0B5A8C;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:var(--ui);color:var(--txt);background:var(--bg1);-webkit-font-smoothing:antialiased;overflow:hidden;-webkit-tap-highlight-color:transparent}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(900px 520px at 10% -8%,var(--glow1),transparent 62%),radial-gradient(780px 480px at 98% 2%,var(--glow3),transparent 60%),radial-gradient(1000px 700px at 58% 110%,var(--glow2),transparent 62%),linear-gradient(178deg,var(--bg1) 0%,var(--bg2) 60%,var(--bg1) 100%)}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.6;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(circle at 50% 28%,#000 18%,transparent 80%);-webkit-mask-image:radial-gradient(circle at 50% 28%,#000 18%,transparent 80%)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--track);border-radius:20px}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--thumb1),var(--thumb2));border-radius:20px;border:2px solid var(--track)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--sky),var(--gp))}
+::-webkit-scrollbar-corner{background:var(--track)}
+*{scrollbar-width:thin;scrollbar-color:var(--gp) var(--track)}
+.top{position:relative;z-index:30;height:64px;display:flex;align-items:center;gap:9px;padding:0 14px;background:linear-gradient(92deg,var(--gp-navy) 0%,var(--gp-deep) 34%,var(--gp) 72%,var(--sky) 100%);box-shadow:0 10px 30px -12px rgba(0,58,112,.6);color:#fff}
+.top::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--gp-navy),var(--gp),var(--sky),#EAF7FF,var(--sky),var(--gp),var(--gp-navy));background-size:220% 100%;animation:flow 7s linear infinite}
+@keyframes flow{to{background-position:-220% 0}}
+@media (prefers-reduced-motion:reduce){.top::after{animation:none}#paper{animation:none}.tbody{transition:none!important}}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.mark{width:40px;height:40px;border-radius:10px;flex:none;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(255,255,255,.5),0 8px 20px -8px rgba(0,20,40,.55)}
+.bname{font-weight:800;font-size:14px;letter-spacing:.12em;line-height:1.1;white-space:nowrap;color:#fff}
+.bsub{font-size:10px;color:rgba(255,255,255,.78);letter-spacing:.18em;font-weight:700;white-space:nowrap;margin-top:2px}
+.top .spacer{flex:1}
+.netbadge{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px;border-radius:20px;font-size:10.5px;font-weight:800;letter-spacing:.08em;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;cursor:pointer;white-space:nowrap}
+.netbadge .d{width:7px;height:7px;border-radius:50%;background:#FFC46B;box-shadow:0 0 8px #FFC46B}
+.netbadge.ready .d{background:#9FE8D2;box-shadow:0 0 9px #9FE8D2}
+.netbadge.off .d{background:#FF8B9C;box-shadow:0 0 9px #FF8B9C}
+.tbtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:36px;padding:0 12px;border-radius:9px;border:1px solid var(--line2);background:var(--surf);color:var(--txt);font-family:var(--ui);font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap;transition:.16s transform,.16s box-shadow,.16s border-color,.16s background,.16s color}
+.tbtn:hover{transform:translateY(-1px);border-color:var(--gp);box-shadow:0 8px 20px -10px var(--gp)}
+.tbtn:active{transform:translateY(0)}
+.tbtn svg{flex:none}
+.top .tbtn{border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.13);color:#fff;height:38px}
+.top .tbtn:hover{background:rgba(255,255,255,.24);border-color:#fff}
+.top .tbtn.cta{background:#fff;color:var(--gp-deep);border:none;box-shadow:0 10px 26px -10px rgba(0,20,40,.65)}
+.top .tbtn.phone{background:linear-gradient(135deg,#FFD79A,#E8A94E);color:#3A2405;border:none}
+.tbtn.sky{border-color:var(--sky);color:var(--gp-deep);background:var(--surf2)}
+[data-theme="night"] .tbtn.sky{color:var(--ice)}
+.tbtn.sky:hover{background:var(--sky-soft)}
+[data-theme="night"] .tbtn.sky:hover{background:#0E3D5E}
+.tbtn.hot{border:none;background:linear-gradient(135deg,var(--gp),var(--gp-deep));color:#fff}
+.tbtn.imp{border:none;background:linear-gradient(135deg,var(--imp1),var(--imp2));color:#fff;box-shadow:0 8px 20px -14px rgba(0,84,157,.9)}
+.tbtn.imp:hover{box-shadow:0 10px 24px -12px rgba(0,84,157,.85);filter:saturate(1.06)}
+.tbtn.big{height:44px;font-size:13.5px;width:100%}
+.tbtn.sm{height:32px;font-size:11.5px;padding:0 9px;font-weight:700}
+.tbtn:disabled{opacity:.45;cursor:not-allowed;transform:none!important}
+.hide-sm{display:inline-flex}
+.wrap{position:relative;z-index:10;display:grid;grid-template-columns:420px 1fr;height:calc(100vh - 64px);height:calc(100dvh - 64px)}
+.panel{border-right:1px solid var(--line);overflow-y:auto;overflow-x:hidden;padding:14px 14px 96px;background:linear-gradient(180deg,var(--surf2),transparent 240px);-webkit-overflow-scrolling:touch}
+.stage{overflow:auto;padding:0 22px 22px;display:flex;flex-direction:column;align-items:center;gap:12px;position:relative;-webkit-overflow-scrolling:touch}
+.stagehead{position:sticky;top:0;z-index:14;width:100%;max-width:1200px;padding:12px 0 8px;background:linear-gradient(180deg,var(--bg1) 78%,transparent);display:flex;flex-direction:column;gap:9px}
+.tools{border:1px solid var(--line);border-radius:12px;background:var(--surf);box-shadow:var(--shadow);overflow:hidden;position:relative}
+.tools::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--sky),var(--gp),var(--gp-navy))}
+.grabrow{display:none;justify-content:center;padding:7px 0 1px;cursor:grab;touch-action:none}
+.grab{width:52px;height:5px;border-radius:5px;background:var(--line2);transition:.18s}
+.tools.dragging .grab{background:var(--sky);width:74px;box-shadow:0 0 12px var(--sky)}
+.thead{display:flex;align-items:center;gap:9px;padding:11px 12px 11px 15px;cursor:pointer;user-select:none;touch-action:none;background:linear-gradient(90deg,rgba(0,121,194,.10),transparent 72%);transition:.16s}
+.thead:hover{background:linear-gradient(90deg,rgba(0,121,194,.18),transparent 72%)}
+.thead:focus-visible{outline:2px solid var(--sky);outline-offset:-3px;border-radius:11px}
+.thead .dot{width:7px;height:7px;border-radius:50%;background:var(--sky);box-shadow:0 0 10px var(--sky);flex:none;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.thead .t{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gp-deep);white-space:nowrap}
+[data-theme="night"] .thead .t{color:var(--ice)}
+.thead .sp{flex:1}
+.tsum{font-size:10px;font-weight:800;color:var(--mut);background:var(--surf3);border:1px solid var(--line);padding:3px 8px;border-radius:20px;white-space:nowrap;display:none}
+.tools.closed .tsum{display:inline-block}
+.qa{display:none;gap:5px}
+.tools.closed .qa{display:flex}
+.qa button{height:28px;padding:0 9px;border-radius:7px;border:1px solid var(--line2);background:var(--surf2);color:var(--txt);font-family:var(--ui);font-size:11px;font-weight:800;cursor:pointer}
+.qa button:hover{border-color:var(--gp);color:var(--gp-deep);background:var(--sky-soft)}
+[data-theme="night"] .qa button:hover{color:var(--ice);background:#0E3D5E}
+.qa button.hot{border:none;background:linear-gradient(135deg,var(--gp),var(--gp-deep));color:#fff}
+.chev{width:26px;height:26px;flex:none;border-radius:7px;border:1px solid var(--line);background:var(--surf2);display:grid;place-items:center;transition:.26s transform}
+.tools.closed .chev{transform:rotate(180deg)}
+.swipehint{font-size:9.5px;font-weight:700;color:var(--mut2);white-space:nowrap}
+.tbody{overflow:hidden;max-height:0;opacity:1;transition:max-height .32s cubic-bezier(.2,.9,.3,1),opacity .22s ease}
+.tools.closed .tbody{opacity:0}
+.tinner{padding:2px 12px 12px 15px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(184px,1fr));gap:8px 14px}
+.tool>label{display:block;font-size:9.5px;font-weight:800;letter-spacing:.07em;color:var(--mut);text-transform:uppercase;margin-bottom:3px;line-height:1.2}
+.trow{display:flex;align-items:center;gap:8px}
+.trow output{font-size:11.5px;font-weight:800;color:var(--accent-text);width:42px;text-align:right;font-variant-numeric:tabular-nums}
+.tchips{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px solid var(--line)}
+.tg2{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;color:var(--txt);cursor:pointer;padding:5px 10px 5px 7px;border-radius:20px;border:1px solid var(--line);background:var(--surf2);transition:.15s}
+.tg2:hover{border-color:var(--gp)}
+.tg2 input{display:none}
+.tg2 i{width:30px;height:17px;border-radius:20px;background:var(--tg-off);border:1px solid var(--tg-off-b);position:relative;transition:.2s;flex:none}
+.tg2 i::after{content:'';position:absolute;top:1.5px;left:1.5px;width:12px;height:12px;border-radius:50%;background:var(--tg-knob);transition:.2s}
+.tg2 input:checked+i{background:linear-gradient(90deg,var(--sky),var(--gp));border-color:var(--gp)}
+.tg2 input:checked+i::after{left:15px;background:#fff}
+.tchips .sp{flex:1}
+.zoomrow{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:7px 11px;border-radius:11px;border:1px solid var(--line);background:var(--surf);box-shadow:var(--shadow)}
+.zoomrow .lbl{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--mut2)}
+.zoom{display:flex;align-items:center;gap:7px;flex:1;min-width:160px}
+.zoom input[type=range]{max-width:200px}
+.zoom output{font-size:11.5px;font-weight:800;color:var(--accent-text);width:42px;text-align:right}
+.pill{font-size:10.5px;font-weight:800;padding:4px 9px;border-radius:20px;border:1px solid var(--line2);color:var(--mut);letter-spacing:.06em;white-space:nowrap}
+.pill.live{color:#fff;background:linear-gradient(135deg,var(--ok),#0E8A63);border:none}
+input[type=range]{-webkit-appearance:none;appearance:none;flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--ice),var(--gp),var(--gp-deep));outline:none;padding:0;border:none;min-width:40px}
+input[type=range]:disabled{opacity:.4}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--gp);cursor:pointer;box-shadow:0 0 0 3px rgba(41,171,226,.25),0 2px 8px rgba(0,40,80,.4);transition:.14s}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.14);border-color:var(--sky)}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border:3px solid var(--gp);border-radius:50%;background:#fff;cursor:pointer}
+.sec{border:1px solid var(--line);border-radius:12px;background:var(--surf);margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow)}
+.sec>summary{list-style:none;cursor:pointer;padding:12px 13px;display:flex;align-items:center;gap:9px;font-size:11.5px;font-weight:800;letter-spacing:.13em;color:var(--gp-deep);user-select:none;background:linear-gradient(90deg,rgba(0,121,194,.12),transparent 72%)}
+[data-theme="night"] .sec>summary{color:var(--ice)}
+.sec>summary::-webkit-details-marker{display:none}
+.sec>summary .dot{width:7px;height:7px;border-radius:50%;background:var(--gp);box-shadow:0 0 10px var(--gp);flex:none}
+.sec>summary .chevs{margin-left:auto;transition:.2s;opacity:.6}
+.sec[open]>summary .chevs{transform:rotate(180deg)}
+.sec>summary .cnt{font-size:10px;padding:2px 8px;border-radius:20px;background:var(--surf3);border:1px solid var(--line);color:var(--mut)}
+.sec>summary .cnt.zero{background:var(--mini-bg);border-color:var(--mini-b);color:var(--mini-t)}
+.sec .body{padding:12px 13px 14px;border-top:1px solid var(--line)}
+.sec.sky>summary{background:linear-gradient(90deg,rgba(41,171,226,.16),transparent 72%)}
+.sec.sky>summary .dot{background:var(--sky);box-shadow:0 0 10px var(--sky)}
+.sec.ok>summary{background:linear-gradient(90deg,rgba(30,169,124,.13),transparent 72%)}
+.sec.ok>summary .dot{background:var(--ok);box-shadow:0 0 10px var(--ok)}
+.sec.weld>summary{background:linear-gradient(90deg,rgba(0,121,194,.16),transparent 72%)}
+.sec.weld>summary .dot{background:var(--gp-deep);box-shadow:0 0 10px var(--gp)}
+label.f{display:block;margin-bottom:9px;min-width:0}
+label.f>span{display:block;font-size:10.5px;font-weight:700;letter-spacing:.07em;color:var(--mut);margin-bottom:4px;text-transform:uppercase}
+input[type=text],input[type=number],select,textarea{width:100%;min-width:0;padding:10px;border-radius:8px;border:1px solid var(--field-b);background:var(--field);color:var(--txt);font-family:var(--ui);font-size:16px;font-weight:500;transition:.15s border-color,.15s box-shadow}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(41,171,226,.22)}
+select{appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path d='M2 4l4 4 4-4' fill='none' stroke='%237E97AC' stroke-width='1.7' stroke-linecap='round'/></svg>");background-repeat:no-repeat;background-position:right 9px center;padding-right:26px;cursor:pointer}
+option{background:var(--surf);color:var(--txt)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.hint{font-size:10.5px;color:var(--mut2);line-height:1.45;margin:-2px 0 9px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:11px}
+.chip{flex:1;min-width:94px;padding:10px 8px;border-radius:9px;border:1px solid var(--field-b);background:var(--chip-off);color:var(--chip-off-t);font-family:var(--ui);font-size:11.5px;font-weight:700;cursor:pointer;text-align:center;transition:.16s;line-height:1.3}
+.chip small{display:block;font-size:9.5px;font-weight:600;opacity:.72;margin-top:2px}
+.chip:hover{border-color:var(--gp);color:var(--gp-deep)}
+[data-theme="night"] .chip:hover{color:var(--ice)}
+.chip.on{background:linear-gradient(135deg,var(--gp),var(--gp-deep));border-color:var(--gp-deep);color:#fff;box-shadow:0 8px 22px -12px var(--gp)}
+.dirgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:11px}
+.dirbtn{padding:10px 4px;border-radius:9px;border:1px solid var(--field-b);background:var(--chip-off);color:var(--chip-off-t);font-family:var(--ui);font-size:11px;font-weight:700;cursor:pointer;text-align:center;transition:.16s;display:flex;flex-direction:column;align-items:center;gap:3px}
+.dirbtn svg{width:20px;height:20px}
+.dirbtn:hover{border-color:var(--gp)}
+.dirbtn.on{background:linear-gradient(135deg,var(--gp),var(--gp-deep));border-color:var(--gp-deep);color:#fff}
+.weldpick{display:flex;flex-direction:column;gap:6px;margin-bottom:6px}
+.weldchk{display:flex;align-items:center;gap:9px;padding:10px;border-radius:9px;border:1px solid var(--line);background:var(--surf2);cursor:pointer;font-size:12.5px;font-weight:600;transition:.15s}
+.weldchk:hover{border-color:var(--gp)}
+.weldchk.on{border-color:var(--sky);background:rgba(41,171,226,.1)}
+.weldchk input{display:none}
+.weldchk .box{width:20px;height:20px;border-radius:6px;border:1.5px solid var(--line2);background:var(--field);flex:none;position:relative;transition:.15s}
+.weldchk .box::after{content:'';position:absolute;left:6px;top:2.5px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) scale(0);transition:.15s}
+.weldchk.on .box{background:linear-gradient(135deg,var(--gp),var(--gp-deep));border-color:var(--gp-deep)}
+.weldchk.on .box::after{transform:rotate(45deg) scale(1)}
+.weldchk .tag{margin-left:auto;font-size:9.5px;font-weight:800;color:var(--mut2);padding:2px 7px;border-radius:20px;background:var(--surf3);border:1px solid var(--line);flex:none}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--surf2);padding:10px;margin-bottom:9px}
+.card h5{margin:0 0 8px;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--gp-deep);display:flex;align-items:center;gap:7px}
+[data-theme="night"] .card h5{color:var(--ice)}
+.card h5 .n{width:19px;height:19px;border-radius:5px;background:linear-gradient(135deg,var(--gp),var(--gp-deep));display:grid;place-items:center;font-size:10px;color:#fff;flex:none}
+.card h5 .kd{margin-left:auto;font-size:9.5px;padding:3px 8px;border-radius:20px;background:var(--surf3);color:var(--mut);border:1px solid var(--line)}
+.card.j h5{color:var(--sky)}
+.card.j h5 .n{background:linear-gradient(135deg,var(--sky),var(--gp));width:auto;padding:0 7px}
+.mini-stamp{margin-left:auto;width:44px;height:44px;flex:none;filter:drop-shadow(0 3px 6px rgba(0,58,112,.25))}
+.mini-stamp svg{display:block;width:44px;height:44px}
+.bendrow{display:flex;gap:10px;align-items:flex-start}
+.bendrow .bfields{flex:1;min-width:0}
+.bendmini{flex:none;width:126px;border:1px solid var(--line);border-radius:9px;background:var(--surf);padding:4px}
+.bendmini svg{display:block;width:100%;height:auto}
+.bendmini .cap{text-align:center;font-size:9px;font-weight:800;color:var(--mut2);padding:2px 0 1px}
+.wzone{border:1px solid var(--line);border-radius:9px;background:var(--surf);padding:9px}
+.wz-head{display:flex;align-items:center;gap:7px;font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--mut);text-transform:uppercase;margin-bottom:8px}
+.wz-head b{color:var(--accent-text);font-size:13px}
+.wz-head .sep{width:1px;height:12px;background:var(--line2)}
+.wz-head .ptag{margin-left:auto;font-size:9px;font-weight:800;color:var(--gp-deep);background:var(--sky-soft);border:1px solid var(--sky);padding:2px 7px;border-radius:20px}
+[data-theme="night"] .wz-head .ptag{color:var(--ice);background:#0E3D5E}
+.wz-rows{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.wz-row{display:flex;align-items:center;gap:6px;animation:rowin .22s ease}
+@keyframes rowin{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.wz-i{width:21px;height:21px;flex:none;border-radius:6px;background:linear-gradient(135deg,var(--sky),var(--gp));color:#fff;font-size:10px;font-weight:800;display:grid;place-items:center}
+.wz-row select{flex:1;min-width:0}
+.rootchk{width:34px;height:38px;flex:none;display:grid;place-items:center;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:var(--field);transition:.15s}
+.rootchk:hover{border-color:var(--gp)}
+.rootchk input{display:none}
+.rootchk i{width:16px;height:16px;border:1.5px solid var(--line2);border-radius:4px;background:var(--surf);position:relative;transition:.15s}
+.rootchk i::after{content:'';position:absolute;left:4.5px;top:1px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) scale(0);transition:.15s}
+.rootchk.on{border-color:var(--gp);background:var(--sky-soft)}
+[data-theme="night"] .rootchk.on{background:#0E3D5E}
+.rootchk.on i{background:linear-gradient(135deg,var(--gp),var(--gp-deep));border-color:var(--gp-deep)}
+.rootchk.on i::after{transform:rotate(45deg) scale(1)}
+.trash{width:34px;height:38px;flex:none;border-radius:8px;border:1px solid var(--mini-b);background:var(--mini-bg);color:var(--mini-t);cursor:pointer;display:grid;place-items:center;transition:.15s;padding:0}
+.trash:hover:not(:disabled){background:var(--dang);border-color:var(--dang);color:#fff}
+.trash:disabled{opacity:.32;cursor:not-allowed}
+/* ── строки справочника: жёсткая сетка, ничего не переносится ── */
+.wsearch{display:flex;gap:7px;margin-bottom:9px;align-items:center}
+#wlist,#flist{display:flex;flex-direction:column;gap:7px;margin-bottom:9px;max-height:360px;overflow-y:auto;overflow-x:hidden;padding-right:5px}
+.wrow{display:grid;gap:6px;align-items:end;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--surf);transition:transform .15s ease,border-color .15s,box-shadow .15s;animation:rowin .2s ease}
+.wrow:hover{border-color:var(--line2);box-shadow:0 8px 20px -14px rgba(0,58,112,.6)}
+.wrow.w{grid-template-columns:20px 74px minmax(44px,1fr) 28px 28px;grid-template-areas:"grip code name info del" "meta meta meta meta meta"}
+.wrow.f{grid-template-columns:minmax(60px,1fr) 28px 28px;grid-template-areas:"name info del" "meta meta meta"}
+.wrow>.a-grip{grid-area:grip}
+.wrow>.a-code{grid-area:code}
+.wrow>.a-name{grid-area:name}
+.wrow>.a-info{grid-area:info}
+.wrow>.a-del{grid-area:del}
+.wrow .f{margin:0}
+.wrow .f>span{font-size:9px;letter-spacing:.05em;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrow input{padding:8px;font-size:14px}
+.wmeta{grid-area:meta;display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-height:24px;padding-left:26px}
+.wrow.f .wmeta{padding-left:0}
+.wmeta .sp{flex:1;min-width:2px}
+.metatag{font-size:9.5px;font-weight:700;padding:2px 7px;border-radius:20px;background:var(--surf3);border:1px solid var(--line);color:var(--mut);max-width:148px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.metatag.demo{background:linear-gradient(135deg,#FFD79A,#E8A94E);color:#3A2405;border:none}
+.metatag.exp{background:var(--mini-bg);border-color:var(--mini-b);color:var(--mini-t)}
+.metatag.valid{background:rgba(30,169,124,.12);border-color:rgba(30,169,124,.34);color:#0E8A63}
+[data-theme="night"] .metatag.valid{color:#8FE7C6}
+.metatag.mute{opacity:.6}
+.grip{width:20px;height:34px;flex:none;border-radius:7px;border:1px solid var(--mv-b);background:var(--mv-bg);color:var(--mv-t);cursor:grab;font-size:11px;letter-spacing:-2px;touch-action:none;user-select:none;padding:0}
+.grip:disabled{opacity:.3;cursor:not-allowed}
+.mini{width:28px;height:34px;flex:none;border-radius:8px;border:1px solid var(--mini-b);background:var(--mini-bg);color:var(--mini-t);cursor:pointer;font-size:13px;padding:0;display:grid;place-items:center;transition:.15s}
+.mini:hover{filter:brightness(1.04)}
+.mini.inf{border-color:var(--mv-b);background:var(--mv-bg);color:var(--mv-t);font-size:12px;font-weight:800;font-style:italic}
+.mini.inf:hover{border-color:var(--gp);background:var(--sky-soft)}
+[data-theme="night"] .mini.inf:hover{background:#0E3D5E}
+.mini.mv{width:24px;height:24px;border-color:var(--mv-b);background:var(--mv-bg);color:var(--mv-t);font-size:11px;border-radius:6px}
+.mini.mv:hover{border-color:var(--gp)}
+.wrow.dragging{transition:none;background:var(--surf3);box-shadow:0 16px 34px -14px rgba(0,58,112,.6);outline:1px solid var(--sky);position:relative}
+.dirtools{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:7px}
+.addb{width:100%;padding:11px;border-radius:8px;border:1px dashed var(--line2);background:transparent;color:var(--mut);font-family:var(--ui);font-size:12.5px;font-weight:700;cursor:pointer;transition:.15s}
+.addb:hover:not(:disabled){border-color:var(--gp);color:var(--gp-deep);background:rgba(0,121,194,.07)}
+[data-theme="night"] .addb:hover:not(:disabled){color:var(--ice)}
+.addb:disabled{opacity:.4;cursor:not-allowed}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;font-size:12.5px;font-weight:600;color:var(--txt);cursor:pointer}
+.tg input{display:none}
+.tg i{width:38px;height:21px;border-radius:20px;background:var(--tg-off);border:1px solid var(--tg-off-b);position:relative;transition:.2s;flex:none}
+.tg i::after{content:'';position:absolute;top:2px;left:2px;width:15px;height:15px;border-radius:50%;background:var(--tg-knob);transition:.2s}
+.tg input:checked+i{background:linear-gradient(90deg,var(--sky),var(--gp));border-color:var(--gp)}
+.tg input:checked+i::after{left:19px;background:#fff}
+.nb{border:1px solid var(--line);border-radius:9px;background:var(--surf2);padding:9px;margin-bottom:8px}
+.nb .tg{padding:0 0 7px}
+.sigbox{position:relative;border:1px dashed var(--line2);border-radius:10px;background:#fff;height:130px;overflow:hidden;touch-action:none}
+#sig{display:block;width:100%;height:100%;cursor:crosshair;touch-action:none}
+.sighint{position:absolute;left:10px;top:8px;font-size:10.5px;color:#9FB4C6;font-weight:600;pointer-events:none}
+.sigclr{position:absolute;right:7px;top:7px;padding:6px 11px;border-radius:7px;border:1px solid #C9DEEF;background:#F4F9FD;color:#0B5E9E;font-size:11px;font-weight:700;cursor:pointer;font-family:var(--ui)}
+.jsearch{display:flex;gap:7px;margin-bottom:9px}
+.jlist{display:flex;flex-direction:column;gap:7px;max-height:250px;overflow-y:auto;padding-right:3px}
+.jitem{border:1px solid var(--line);border-radius:9px;background:var(--surf2);padding:9px;display:flex;align-items:center;gap:7px;transition:.15s}
+.jitem:hover{border-color:var(--gp);background:rgba(0,121,194,.08)}
+.jitem.sel{border-color:var(--sky);background:rgba(41,171,226,.12)}
+.jitem .meta{min-width:0;flex:1}
+.jitem .t{font-size:12.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jitem .s{font-size:10.5px;color:var(--mut2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.jitem button{width:30px;height:30px;flex:none;border-radius:7px;border:1px solid var(--line2);background:var(--surf);color:var(--mut);cursor:pointer;font-size:12px;display:grid;place-items:center;padding:0}
+.jitem button:hover{color:#fff;border-color:var(--gp);background:var(--gp)}
+.jitem button.del:hover{border-color:var(--dang);background:var(--dang)}
+.jchk{flex:none;width:18px;height:18px;position:relative;cursor:pointer;display:block}
+.jchk input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.jchk i{position:absolute;inset:0;border-radius:5px;border:1.5px solid var(--line2);background:var(--field)}
+.jchk i::after{content:'';position:absolute;left:4.5px;top:1.5px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) scale(0);transition:.15s}
+.jchk input:checked+i{background:linear-gradient(135deg,var(--gp),var(--gp-deep));border-color:var(--gp-deep)}
+.jchk input:checked+i::after{transform:rotate(45deg) scale(1)}
+#jbulk{display:none;align-items:center;gap:8px;margin-top:8px;padding:8px 9px;border-radius:9px;border:1px solid var(--sky);background:rgba(41,171,226,.12);font-size:12px;font-weight:700}
+#jbulk.on{display:flex}
+#jbulk .cnt{flex:1;color:var(--gp-deep)}
+[data-theme="night"] #jbulk .cnt{color:var(--ice)}
+#jbulk button{padding:6px 11px;border-radius:7px;border:1px solid var(--dang);background:var(--dang);color:#fff;font-size:11.5px;font-weight:800;cursor:pointer;font-family:var(--ui)}
+#jbulk button.ghost{border-color:var(--line2);background:var(--surf);color:var(--mut)}
+.empty{font-size:12px;color:var(--mut2);text-align:center;padding:14px 6px;line-height:1.6}
+.emptybig{border:1px dashed var(--line2);border-radius:11px;padding:18px 14px;text-align:center;background:linear-gradient(180deg,var(--surf2),transparent)}
+.emptybig .ic{width:44px;height:44px;margin:0 auto 10px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--sky),var(--gp-deep));color:#fff;font-size:20px;box-shadow:0 10px 24px -14px var(--gp)}
+.emptybig h6{margin:0 0 5px;font-size:13px;font-weight:800;color:var(--txt)}
+.emptybig p{margin:0 0 12px;font-size:11.5px;color:var(--mut);line-height:1.55}
+.paperwrap{width:100%;display:flex;justify-content:center;padding-bottom:40px}
+#paper{background:#fff;border-radius:3px;flex:none;box-shadow:var(--paper-sh);transition:width .16s ease;animation:pop .5s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+#paper svg{display:block;width:100%;height:auto}
+.toasts{position:fixed;right:14px;bottom:14px;z-index:400;display:flex;flex-direction:column;gap:9px;align-items:flex-end;max-width:calc(100vw - 28px)}
+.toast{display:flex;align-items:center;gap:11px;padding:11px 14px;border-radius:11px;border:1px solid var(--line2);background:var(--surf);color:var(--txt);box-shadow:var(--shadow);font-size:13px;font-weight:600;max-width:360px;animation:tin .3s cubic-bezier(.2,.9,.3,1.2)}
+.toast .ic{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);flex:none}
+.toast.warn .ic{background:var(--warn);box-shadow:0 0 10px var(--warn)}
+.toast.err .ic{background:var(--dang);box-shadow:0 0 10px var(--dang)}
+.toast button{padding:6px 11px;border-radius:7px;border:1px solid var(--gp);background:var(--gp);color:#fff;font-size:11.5px;font-weight:800;cursor:pointer;font-family:var(--ui)}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+.scrim{position:fixed;inset:0;z-index:300;background:rgba(4,18,31,.62);backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center}
+.scrim.on{display:flex;animation:fade .22s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.sheet{width:min(760px,100%);max-height:94dvh;background:var(--surf);border-radius:18px 18px 0 0;border:1px solid var(--line);border-bottom:none;box-shadow:0 -20px 60px -20px rgba(0,20,40,.7);display:flex;flex-direction:column;animation:up .3s cubic-bezier(.2,.9,.3,1.05)}
+@keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:none;opacity:1}}
+.sheet .sh{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:linear-gradient(92deg,var(--gp-navy),var(--gp-deep) 60%,var(--gp));color:#fff;border-radius:17px 17px 0 0}
+.sheet .sh .t{font-size:14px;font-weight:800;letter-spacing:.05em}
+.sheet .sh .s{font-size:10.5px;opacity:.82;font-weight:600;margin-top:2px}
+.sheet .sh .x{margin-left:auto;width:34px;height:34px;flex:none;border-radius:9px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);color:#fff;font-size:16px;cursor:pointer}
+.sheet .sb{padding:16px;overflow-y:auto;display:flex;flex-direction:column;gap:13px}
+.pbox{border:1px solid var(--line);border-radius:12px;background:var(--surf2);padding:13px}
+.pbox h4{margin:0 0 9px;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--gp-deep);display:flex;align-items:center;gap:8px}
+[data-theme="night"] .pbox h4{color:var(--ice)}
+.pbox h4 .b{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-size:11px;color:#fff;background:linear-gradient(135deg,var(--gp),var(--gp-deep));flex:none}
+.pbox ol{margin:0;padding-left:20px;font-size:13px;line-height:1.65;color:var(--txt)}
+.pbox ol li{margin-bottom:5px}
+.pbox code{font-family:var(--mono);font-size:11.5px;background:var(--surf3);border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:var(--gp-deep);word-break:break-all}
+[data-theme="night"] .pbox code{color:var(--ice)}
+.pacts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.urlrow{display:flex;gap:8px;align-items:center}
+.urlrow input{flex:1;font-size:13px}
+.tres{display:flex;flex-direction:column;gap:6px;max-height:210px;overflow-y:auto}
+.tline{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:600;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surf)}
+.tline .d{width:8px;height:8px;border-radius:50%;flex:none}
+.tline.ok .d{background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.tline.bad .d{background:var(--dang);box-shadow:0 0 8px var(--dang)}
+.tline .r{margin-left:auto;font-size:10.5px;font-weight:800;color:var(--mut2)}
+.drop{border:2px dashed var(--line2);border-radius:13px;padding:24px 16px;text-align:center;background:linear-gradient(180deg,var(--surf2),transparent);transition:.18s;cursor:pointer}
+.drop.hot{border-color:var(--sky);background:rgba(41,171,226,.12);transform:scale(1.01)}
+.drop .ic{width:52px;height:52px;margin:0 auto 11px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--imp1),var(--imp2));color:#fff;font-size:24px;box-shadow:0 12px 28px -16px var(--gp-deep)}
+.drop h6{margin:0 0 5px;font-size:14px;font-weight:800}
+.drop p{margin:0;font-size:11.5px;color:var(--mut);line-height:1.55}
+.tbl{width:100%;border-collapse:collapse;font-size:11.5px}
+.tbl th{position:sticky;top:0;background:var(--surf3);color:var(--gp-deep);font-size:9.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:7px 8px;text-align:left;border-bottom:1px solid var(--line2);white-space:nowrap}
+[data-theme="night"] .tbl th{color:var(--ice)}
+.tbl td{padding:6px 8px;border-bottom:1px solid var(--line);color:var(--txt);white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.tbl tr:hover td{background:rgba(0,121,194,.06)}
+.tblwrap{max-height:230px;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--surf)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}
+.stat{border:1px solid var(--line);border-radius:10px;background:var(--surf);padding:9px 10px}
+.stat b{display:block;font-size:20px;font-weight:800;color:var(--accent-text);font-variant-numeric:tabular-nums;line-height:1.1}
+.stat span{display:block;font-size:9.5px;font-weight:700;letter-spacing:.06em;color:var(--mut2);text-transform:uppercase;margin-top:3px}
+.tabs{display:none}
+@media (max-width:1080px){
+  .hide-sm{display:none}
+  .wrap{grid-template-columns:1fr}
+  .panel{border-right:none;padding-bottom:118px}
+  .stage{padding:0 10px 118px}
+  .wrap[data-view="doc"] .panel{display:none}
+  .wrap[data-view="form"] .stage{display:none}
+  .tabs{display:flex;position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:120;gap:4px;padding:5px;border-radius:14px;border:1px solid var(--line2);background:var(--surf);box-shadow:var(--shadow)}
+  .tabs button{padding:11px 22px;border-radius:10px;border:none;background:transparent;color:var(--mut);font-family:var(--ui);font-size:12.5px;font-weight:800;cursor:pointer}
+  .tabs button.on{background:linear-gradient(135deg,var(--gp),var(--gp-deep));color:#fff}
+  .bname{font-size:11.5px;letter-spacing:.08em}.bsub{display:none}
+  .tgrid{grid-template-columns:1fr 1fr}
+  .grabrow{display:flex}
+  .thead{padding-top:6px}
+}
+@media (max-width:560px){
+  .top{padding:0 10px;gap:6px;height:60px}
+  .wrap{height:calc(100dvh - 60px)}
+  .tbtn{padding:0 10px;font-size:12px}
+  .tbtn .lbl{display:none}
+  .tgrid{grid-template-columns:1fr}
+  .bendrow{flex-direction:column}
+  .bendmini{width:100%}
+  .mark{width:34px;height:34px}
+  .qa .hide-xs{display:none}
+  .swipehint{display:none}
+  .g3{grid-template-columns:1fr 1fr}
+  .netbadge{padding:0 8px;font-size:9.5px}
+}
+@media (max-width:400px){
+  .wrow.w{grid-template-columns:18px 62px minmax(40px,1fr) 26px 26px;gap:5px}
+  .wrow.f{grid-template-columns:minmax(50px,1fr) 26px 26px;gap:5px}
+  .mini{width:26px}
+  .grip{width:18px}
+  .wmeta{padding-left:23px}
+  .panel{padding-left:10px;padding-right:10px}
+}
+@media print{
+  body{background:#fff!important;overflow:visible!important}
+  body::before,body::after{display:none!important}
+  .top,.panel,.stagehead,.tabs,.toasts,.scrim{display:none!important}
+  .wrap{display:block!important;height:auto!important}
+  .stage{display:block!important;padding:0!important;overflow:visible!important}
+  .paperwrap{display:block!important;padding:0!important}
+  #paper{width:100%!important;box-shadow:none!important;border-radius:0!important;animation:none!important}
+  #paper svg{width:100%!important;height:auto!important;max-height:190mm}
+}
+</style>
+<style id="pagestyle">@page{size:A4 landscape;margin:8mm}</style>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png"></head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M8.2 23V6.2h9.6" fill="none" stroke="#0079C2" stroke-width="3.6" stroke-linecap="square"></path><path d="M14.6 6.2c1.8-2.6 4.6-3.4 6.8-2.2-.4 2.8-2.6 4.6-5.2 4.6" fill="#29ABE2"></path><path d="M8.2 23h4" stroke="#00549D" stroke-width="3.6" stroke-linecap="square"></path></svg></div>
+    <div><div class="bname">СХЕМА СВАРНЫХ СОЕДИНЕНИЙ</div><div class="bsub">ГАЗПРОМ ТРАНСГАЗ ЮГОРСК · НУАВР</div></div>
+  </div>
+  <div class="spacer"></div>
+  <button class="netbadge ready" id="netBadge" title="Состояние офлайн-режима"><span class="d"></span><span id="netTxt">ЛОКАЛЬНЫЙ ФАЙЛ</span></button>
+  <button class="tbtn phone" id="btnPhone">📱<span class="lbl">Установка</span></button>
+  <button class="tbtn" id="btnTheme" title="Тема"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path></svg><span class="lbl">Ночь</span></button>
+  <button class="tbtn hide-sm" id="btnSave"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 3h11l3 3v15H5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path><path d="M8 3v6h7V3M8 21v-7h8v7" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path></svg>В журнал</button>
+  <button class="tbtn cta" id="btnPrint"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M7 9V3h10v6M7 19H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"></path><rect x="7" y="14" width="10" height="7" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"></rect></svg><span class="lbl">PDF</span></button>
+</header>
+
+<div class="wrap" id="wrap" data-view="form">
+  <aside class="panel" id="panel"></aside>
+  <main class="stage" id="stage">
+    <div class="stagehead">
+      <section class="tools closed" id="tools">
+        <div class="grabrow" id="toolsGrab" aria-hidden="true"><span class="grab"></span></div>
+        <div class="thead" id="toolsHead" role="button" tabindex="0" aria-expanded="false" aria-controls="toolsBody">
+          <span class="dot"></span><span class="t">ОФОРМЛЕНИЕ · LIVE</span>
+          <span class="pill live hide-sm">● СРАЗУ</span><span class="sp"></span>
+          <span class="tsum" id="toolsSum">⌀46 · №32 · 4px</span>
+          <span class="swipehint" id="toolsHint">клик — развернуть</span>
+          <span class="qa" id="toolsQA">
+            <button data-t="rand" title="Случайная схема">🎲</button>
+            <button data-t="reset" title="Сбросить">↺</button>
+            <button data-t="svg" class="hide-xs">SVG</button>
+            <button data-t="png" class="hide-xs">PNG</button>
+            <button data-t="print" class="hot">PDF</button>
+          </span>
+          <span class="chev"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 7.5l4-4 4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+        </div>
+        <div class="tbody" id="toolsBody" style=""><div class="tinner">
+          <div class="tgrid">
+            <div class="tool"><label>Радиус расстановки сварщиков</label><div class="trow"><input type="range" data-path="style.stampR" min="26" max="66" step="1"><output data-out="style.stampR">46</output></div></div>
+            <div class="tool"><label>Кегль клейм</label><div class="trow"><input type="range" data-path="style.stampFont" min="6" max="44" step="1" disabled=""><output data-out="style.stampFont">авто</output></div></div>
+            <div class="tool"><label>Кегль номера стыка</label><div class="trow"><input type="range" data-path="style.jointFont" min="20" max="44" step="1"><output data-out="style.jointFont">32</output></div></div>
+            <div class="tool"><label>Толщина линий</label><div class="trow"><input type="range" data-path="style.lineW" min="2" max="8" step="0.5"><output data-out="style.lineW">4</output></div></div>
+            <div class="tool"><label>Радиус отвода</label><div class="trow"><input type="range" data-path="style.bendR" min="1.2" max="3" step="0.1"><output data-out="style.bendR">1.9</output></div></div>
+            <div class="tool"><label>Длина соседней трубы</label><div class="trow"><input type="range" data-path="style.stubLen" min="60" max="200" step="10"><output data-out="style.stubLen">100</output></div></div>
+            <div class="tool"><label>Формат листа</label><select data-path="style.orient"><option value="landscape">A4 · альбомная</option><option value="portrait">A4 · книжная</option></select></div>
+            <div class="tool"><label>Тема интерфейса</label><select data-path="style.theme"><option value="day">День · корпоративная</option><option value="night">Ночь · смена</option></select></div>
+          </div>
+          <div class="tchips">
+            <label class="tg2"><input type="checkbox" data-path="style.stampAuto"><i></i><span>Авто-кегль</span></label>
+            <label class="tg2"><input type="checkbox" data-path="style.arrow"><i></i><span>Стрелка Х.Г.</span></label>
+            <label class="tg2"><input type="checkbox" data-path="style.stubs"><i></i><span>Концы труб</span></label>
+            <label class="tg2"><input type="checkbox" data-path="style.guides"><i></i><span>Направляющие</span></label>
+            <span class="sp"></span>
+            <button class="tbtn" data-t="rand">🎲 Случайно</button>
+            <button class="tbtn" data-t="reset">↺ Сброс</button>
+            <button class="tbtn sky" data-t="svg">SVG</button>
+            <button class="tbtn sky" data-t="png">PNG</button>
+            <button class="tbtn hot" data-t="print">PDF</button>
+          </div>
+        </div></div>
+      </section>
+      <div class="zoomrow">
+        <span class="lbl">ПРЕДПРОСМОТР</span>
+        <div class="zoom"><input type="range" id="zoom" min="35" max="180" value="80" aria-label="Масштаб"><output id="zoomOut">98%</output></div>
+        <button class="tbtn sky" id="btnFit" style="height:32px">Вписать</button>
+        <span class="pill" id="fmtPill">A4 · альбом</span>
+      </div>
+    </div>
+    <div class="paperwrap"><div id="paper" style="width: 1106px;"></div></div>
+  </main>
+</div>
+<nav class="tabs"><button data-v="form" class="on">ДАННЫЕ</button><button data-v="doc">СХЕМА</button></nav>
+
+<div class="scrim" id="phoneScrim"><div class="sheet" role="dialog" aria-label="Установка и офлайн">
+  <div class="sh"><div><div class="t">📱 Установка и офлайн-режим</div><div class="s">Один файл · без сервера · данные только на устройстве</div></div><button class="x" data-close="phoneScrim">✕</button></div>
+  <div class="sb">
+    <div class="pbox">
+      <h4><span class="b">◉</span>СОСТОЯНИЕ</h4>
+      <div class="statgrid" style="margin-bottom:11px">
+        <div class="stat"><b id="stNet">онлайн</b><span>Сеть</span></div>
+        <div class="stat"><b id="stSw">не нужен</b><span>Service Worker</span></div>
+        <div class="stat"><b id="stCache">0</b><span>Файлов в кэше</span></div>
+      </div>
+      <div class="pacts">
+        <button class="tbtn hot big" id="pSwReg">⟳ Подключить офлайн</button>
+        <button class="tbtn big" id="pSwUpd" disabled="">⬆ Обновить версию</button>
+        <button class="tbtn big" id="pSwClear">🗑 Очистить кэш</button>
+        <button class="tbtn big" id="pInstall">＋ На главный экран</button>
+      </div>
+      <div class="hint" id="swNote" style="margin:10px 0 0">Файл открыт локально — приложение уже работает без сети. Для установки на телефон разместите комплект на хостинге.</div>
+    </div>
+    <div class="pbox">
+      <h4><span class="b">⬇</span>ОФЛАЙН-КОМПЛЕКТ ДЛЯ ХОСТИНГА</h4>
+      <div class="hint" style="margin-bottom:10px">Положите эти файлы в одну папку на любом статическом хостинге или на корпоративный сервер — получите устанавливаемое приложение с офлайном.</div>
+      <div class="pacts">
+        <button class="tbtn imp big" id="dlBundle">⬇ Скачать весь комплект</button>
+        <button class="tbtn big" id="dlApp">index.html</button>
+        <button class="tbtn big" id="dlSw">sw.js</button>
+        <button class="tbtn big" id="dlMan">manifest.webmanifest</button>
+        <button class="tbtn big" id="dlIcons">icon-192 / icon-512</button>
+        <button class="tbtn sky big" id="pShare">↗ Поделиться файлом</button>
+      </div>
+    </div>
+    <div class="pbox"><h4><span class="b">1</span>ANDROID · CHROME</h4><ol>
+      <li>Скачайте комплект и разместите на хостинге (Cloudflare Pages / Netlify / внутренний сервер).</li>
+      <li>Откройте ссылку в Chrome — приложение само подключит <code>sw.js</code>.</li>
+      <li>Меню ⋮ → <b>«Установить приложение»</b>. Дальше работает без сети.</li>
+      <li>Без хостинга: скачайте <code>index.html</code> и откройте файл локально.</li>
+    </ol></div>
+    <div class="pbox"><h4><span class="b">2</span>IPHONE · SAFARI</h4><ol>
+      <li>Откройте ссылку в Safari (обязательно HTTPS).</li>
+      <li>«Поделиться» → <b>«На экран Домой»</b>.</li>
+      <li>После первого запуска контент кэшируется и открывается без сети.</li>
+    </ol></div>
+    <div class="pbox"><h4><span class="b">3</span>WINDOWS · EDGE / CHROME</h4><ol>
+      <li>Откройте ссылку — в адресной строке появится иконка установки.</li>
+      <li>Нажмите «Установить» — приложение появится в меню Пуск отдельным окном.</li>
+    </ol></div>
+    <div class="pbox">
+      <h4><span class="b">✓</span>САМОТЕСТ ОТРИСОВКИ</h4>
+      <button class="tbtn hot big" id="pTest" style="margin-bottom:10px">▶ Запустить проверку</button>
+      <div class="tres" id="pTestRes"><div class="empty">Проверка ещё не запускалась</div></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="scrim" id="impScrim"><div class="sheet" role="dialog" aria-label="Импорт справочника">
+  <div class="sh"><div><div class="t" id="impTitle">📥 Импорт справочника</div><div class="s">Excel .xlsx · CSV · JSON — обработка целиком на устройстве</div></div><button class="x" data-close="impScrim">✕</button></div>
+  <div class="sb" id="impBody"></div>
+</div></div>
+
+<div class="scrim" id="detScrim"><div class="sheet" role="dialog" aria-label="Карточка">
+  <div class="sh"><div><div class="t" id="detTitle">Карточка</div><div class="s" id="detSub"></div></div><button class="x" data-close="detScrim">✕</button></div>
+  <div class="sb" id="detBody"></div>
+</div></div>
+
+<div class="toasts" id="toasts"></div>
+
+<script>
+"use strict";
+const DOC_FONT="'Play','Roboto Condensed','Arial Black','Arial Narrow',sans-serif";
+const LS_STATE='weld.scheme.v21',LS_JOURNAL='weld.journal.v21',LS_UI='weld.ui.v21';
+const PURGE=['v14','v15','v16','v17','v18','v19','v20'].flatMap(v=>['weld.scheme.'+v,'weld.journal.'+v,'weld.ui.'+v]).concat(['weld.dir.v9']);
+const MAX_W=8,PW=104,HH=PW/2;
+const MODES={pair:{n:2,title:'Деталь + Деталь',sub:'1 стык'},spool:{n:3,title:'Захлёст',sub:'2 стыка'},tee:{n:4,title:'Тройник + Катушки',sub:'до 3 стыков'}};
+const KIND_NAME={pipe:'Труба',spool:'Катушка',bend:'Отвод',cap:'Заглушка',tee:'Тройник'};
+const TEE_WELDS=[{k:'mainLeft',t:'Стык 1 — слева, основная магистраль',tag:'СТЫК 1'},{k:'mainRight',t:'Стык 2 — справа, основная магистраль',tag:'СТЫК 2'},{k:'branch',t:'Стык ответвление',tag:'ОТВЕТВ.'}];
+const TRASH='<svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const DIRICON={up:'<svg viewBox="0 0 24 24" fill="none"><path d="M12 20V6M6 12l6-6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',down:'<svg viewBox="0 0 24 24" fill="none"><path d="M12 4v14M6 12l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',left:'<svg viewBox="0 0 24 24" fill="none"><path d="M20 12H6M12 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',right:'<svg viewBox="0 0 24 24" fill="none"><path d="M4 12h14M12 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const rad=d=>d*Math.PI/180,deg=r=>r*180/Math.PI;
+const D=a=>({x:Math.cos(a),y:Math.sin(a)});
+const N=a=>({x:-Math.sin(a),y:Math.cos(a)});
+const add=(p,d,k)=>({x:p.x+d.x*k,y:p.y+d.y*k});
+const XF=(o,a,u,v)=>({x:o.x+Math.cos(a)*u-Math.sin(a)*v,y:o.y+Math.sin(a)*u+Math.cos(a)*v});
+const poly=p=>p.map(q=>q.x.toFixed(1)+','+q.y.toFixed(1)).join(' ');
+function load(k){try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function purgeOld(){let n=0;PURGE.forEach(k=>{try{if(localStorage.getItem(k)!==null){localStorage.removeItem(k);n++}}catch(e){}});return n}
+function shortUnit(u){return String(u||'').replace(/Надымское\s+УАВР\s*/i,'').replace(/\s+/g,' ').trim()}
+function shortName(full){
+  const p=String(full||'').trim().replace(/\s+/g,' ').split(' ').filter(Boolean);
+  if(p.length<2)return String(full||'').trim();
+  if(p.length===2&&p[1].length<=3)return p.join(' ');
+  return p[0]+' '+p.slice(1).map(x=>x[0].toUpperCase()+'.').join('');
+}
+function parseDate(s){
+  const t=String(s||'').trim();if(!t)return null;
+  const m=/^(\d{1,2})[.\/-](\d{1,2})[.\/-](\d{2,4})$/.exec(t);
+  if(!m)return null;
+  let a=+m[1],b=+m[2],y=+m[3];if(y<100)y+=2000;
+  let d,mo;
+  if(a>12){d=a;mo=b}else if(b>12){mo=a;d=b}else{d=a;mo=b}
+  if(mo<1||mo>12||d<1||d>31)return null;
+  const dt=new Date(y,mo-1,d);
+  return isNaN(dt.getTime())?null:dt;
+}
+function fmtDate(dt){return dt?String(dt.getDate()).padStart(2,'0')+'.'+String(dt.getMonth()+1).padStart(2,'0')+'.'+dt.getFullYear():''}
+
+function mkJoint(label,n){return{label,welders:Array.from({length:n||2},()=>''),roots:Array.from({length:n||2},()=>false)}}
+function defaultState(){return{
+  header:{branch:'Лонг-Юганское ЛПУМГ',mg:'МГ "Уренгой-Петровск"',pk:'325,9-327,4 км',date:'03.08.26',temp:'+29',flow:'left'},
+  mode:'spool',tee:{dir:'up',welds:['mainLeft','mainRight','branch']},
+  neighbors:{left:{on:true,label:'11'},right:{on:true,label:'2'},branch:{on:true,label:'12КП'}},
+  elements:[
+    {kind:'pipe',dia:'1420',thick:'18,7',num:'2411',len:'1500',angle:90,dir:'down'},
+    {kind:'pipe',dia:'1420',thick:'18,7',num:'2333',len:'3000',angle:90,dir:'down'},
+    {kind:'pipe',dia:'1420',thick:'18,7',num:'2508',len:'6550',angle:90,dir:'down'},
+    {kind:'spool',dia:'1420',thick:'18,7',num:'2413',len:'1500',angle:90,dir:'down'}],
+  joints:{j0:mkJoint('42КП',4),j1:mkJoint('43КП',2),mainLeft:mkJoint('42КП',2),mainRight:mkJoint('43КП',2),branch:mkJoint('44КП',2)},
+  welders:[],fittersDir:[],
+  source:'Реестр аттестованных сварщиков НАКС (naks.ru)',
+  crew:{fitters:[''],position:'Мастер УАВР',name:'',sign:''},
+  style:{lineW:4,stampR:46,jointFont:32,stampFont:18,stampAuto:true,bendR:1.9,stubLen:100,orient:'landscape',arrow:true,stubs:true,guides:false,theme:'day'}
+};}
+function normalize(st){
+  const d=defaultState();
+  st.header=Object.assign({},d.header,st.header||{});
+  st.crew=Object.assign({},d.crew,st.crew||{});
+  st.style=Object.assign({},d.style,st.style||{});
+  st.tee=Object.assign({},d.tee,st.tee||{});
+  if(!['up','down','left','right'].includes(st.tee.dir))st.tee.dir='up';
+  if(!Array.isArray(st.tee.welds)||!st.tee.welds.length)st.tee.welds=['branch'];
+  st.tee.welds=TEE_WELDS.map(w=>w.k).filter(k=>st.tee.welds.includes(k));
+  if(!st.tee.welds.length)st.tee.welds=['branch'];
+  st.neighbors=st.neighbors||{};
+  ['left','right','branch'].forEach(k=>{st.neighbors[k]=Object.assign({on:false,label:''},st.neighbors[k]||{})});
+  if(!MODES[st.mode])st.mode='spool';
+  if(!Array.isArray(st.elements))st.elements=d.elements;
+  st.joints=st.joints||{};
+  ['j0','j1','mainLeft','mainRight','branch'].forEach(k=>{
+    st.joints[k]=Object.assign({},d.joints[k],st.joints[k]||{});
+    if(!Array.isArray(st.joints[k].welders)||!st.joints[k].welders.length)st.joints[k].welders=[''];
+    st.joints[k].welders=st.joints[k].welders.map(c=>String(c==null?'':c)).slice(0,MAX_W);
+    if(!Array.isArray(st.joints[k].roots))st.joints[k].roots=[];
+    st.joints[k].roots=st.joints[k].welders.map((_,i)=>!!st.joints[k].roots[i]);
+    if(typeof st.joints[k].label!=='string')st.joints[k].label='';
+  });
+  st.welders=Array.isArray(st.welders)?st.welders.map(w=>({name:String(w.name||''),code:String(w.code||''),unit:String(w.unit||''),method:String(w.method||''),grade:String(w.grade||''),dia:String(w.dia||''),thick:String(w.thick||''),valid:String(w.valid||''),demo:!!w.demo})):[];
+  st.fittersDir=Array.isArray(st.fittersDir)?st.fittersDir.map(f=>({name:String(f.name||''),unit:String(f.unit||''),demo:!!f.demo})):[];
+  if(typeof st.source!=='string')st.source=d.source;
+  if(typeof st.crew.fitters==='string')st.crew.fitters=st.crew.fitters.split(/[,\n;]/).map(s=>s.trim()).filter(Boolean);
+  if(!Array.isArray(st.crew.fitters)||!st.crew.fitters.length)st.crew.fitters=[''];
+  st.crew.fitters=st.crew.fitters.map(s=>String(s==null?'':s));
+  st.style.bendR=clamp(+st.style.bendR||1.9,1.2,3);
+  st.style.stubLen=clamp(+st.style.stubLen||100,60,200);
+  st.elements.forEach(e=>{if(!KIND_NAME[e.kind])e.kind='pipe';if(e.angle==null||isNaN(+e.angle))e.angle=90;if(e.dir!=='up')e.dir='down';if(e.len==null)e.len='';});
+  return st;
+}
+function seedJournal(){
+  const mk=(mode,dir,welds,title,ago)=>{const s=defaultState();s.mode=mode;if(dir)s.tee.dir=dir;if(welds)s.tee.welds=welds;
+    s.neighbors={left:{on:true,label:'11'},right:{on:true,label:'2'},branch:{on:mode==='tee',label:'12КП'}};
+    return{id:'d'+ago,title,at:Date.now()-ago*36e5,st:s}};
+  return[
+    mk('spool',null,null,'Захлёст · 2 стыка (шаблон)',3),
+    mk('pair',null,null,'Отвод 90° + труба (шаблон)',26),
+    mk('tee','left',['mainLeft'],'Тройник влево · 1 стык (шаблон)',50),
+    mk('tee','down',['mainLeft','branch'],'Тройник вниз · 2 стыка (шаблон)',74)];
+}
+let purged=purgeOld();
+let S=normalize(load(LS_STATE)||defaultState());
+let JOURNAL=load(LS_JOURNAL)||seedJournal();
+const UI=Object.assign({toolsOpen:true},load(LS_UI)||{});
+let jSearch='',jSort='new',wSearch='',fSearch='',zoom=.8;
+const jSel=new Set();
+function persist(){save(LS_STATE,S)}
+function persistUI(){save(LS_UI,UI)}
+function elemCount(){return MODES[S.mode].n}
+function activeJointKeys(){if(S.mode==='pair')return['j0'];if(S.mode==='spool')return['j0','j1'];return TEE_WELDS.map(w=>w.k).filter(k=>S.tee.welds.includes(k))}
+function syncArrays(){
+  const ne=elemCount();
+  while(S.elements.length<ne)S.elements.push({kind:'pipe',dia:'1420',thick:'18,7',num:'',len:'',angle:90,dir:'down'});
+  S.elements.length=ne;
+  S.elements.forEach((e,i)=>{
+    if(S.mode==='spool')e.kind='pipe';
+    else if(S.mode==='tee')e.kind=(i===1?'tee':'spool');
+    else if(!['pipe','bend','cap'].includes(e.kind))e.kind='pipe';
+  });
+  Object.keys(S.joints).forEach(k=>{const j=S.joints[k];j.roots=j.welders.map((_,i)=>!!j.roots[i])});
+  if(!S.crew.fitters.length)S.crew.fitters=[''];
+}
+function usedCodes(){const s=new Set();activeJointKeys().forEach(k=>{const j=S.joints[k];if(j)j.welders.forEach(c=>{const v=(c||'').trim();if(v)s.add(v)})});return s}
+function neighborOn(side){
+  if(side==='branch')return S.mode==='tee'&&S.neighbors.branch.on;
+  if(!S.neighbors[side].on)return false;
+  if(S.mode==='pair'){const e=side==='left'?S.elements[0]:S.elements[1];if(e&&e.kind==='cap')return false}
+  return true;
+}
+const SUN='<svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const MOON='<svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+function applyTheme(){const n=S.style.theme==='night';document.documentElement.dataset.theme=n?'night':'day';const b=$('#btnTheme');if(b)b.innerHTML=(n?MOON:SUN)+'<span class="lbl">'+(n?'Ночь':'День')+'</span>';const mt=document.querySelector('meta[name=theme-color]');if(mt)mt.content=n?'#04121F':'#00549D'}
+const meas=document.createElement('canvas').getContext('2d');
+function tw(str,size){meas.font='700 '+size+'px '+DOC_FONT;return meas.measureText(String(str||'')).width}
+function fit(str,maxW,size,min){let s=size;const m=min||5;while(s>m&&tw(str,s)>maxW)s-=.5;return Math.max(m,s)}
+function setPath(o,p,v){const a=p.split('.');let t=o;for(let i=0;i<a.length-1;i++){if(t[a[i]]==null)t[a[i]]={};t=t[a[i]]}t[a[a.length-1]]=v}
+function getPath(o,p){return p.split('.').reduce((a,k)=>a==null?undefined:a[k],o)}
+function txt(x,y,str,size,o){o=o||{};const s=o.maxW?fit(str,o.maxW,size,o.min||5):size;return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-family="${DOC_FONT}" font-weight="700" font-size="${s.toFixed(1)}" fill="#000" text-anchor="${o.anchor||'middle'}"${o.rot?` transform="rotate(${o.rot.toFixed(2)} ${x.toFixed(1)} ${y.toFixed(1)})"`:''}>${esc(str)}</text>`}
+function stampGeom(R,n){return{tR:n===1?0:R*0.56,pad:Math.max(2,R*0.06)}}
+function boxFits(R,n,mid,bx,by,w,h,pad){const al=Math.PI/n;for(let sx=-1;sx<=1;sx+=2)for(let sy=-1;sy<=1;sy+=2){const x=bx+sx*w/2,y=by+sy*h/2,r=Math.hypot(x,y);if(r>R-pad)return false;if(n>1){let d=Math.atan2(y,x)-mid;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;if(Math.abs(d)>al-pad/Math.max(r,1))return false}}return true}
+function stampFits(R,n,codes,roots,size,g){const off=(n===2)?180:-90,st=360/n;for(let i=0;i<n;i++){const c=(codes[i]||'').trim()||'—';const mid=(off+(i+.5)*st)*Math.PI/180;const bx=g.tR*Math.cos(mid),by=g.tR*Math.sin(mid);if(!boxFits(R,n,mid,bx,by,tw(c,size),size*.72,g.pad))return false;if(roots[i]){const ms=size*.62;if(!boxFits(R,n,mid,bx,by-size*.85,tw('П.',ms),ms*.72,g.pad))return false}}return true}
+function stampFontSize(R,n,codes,roots,manual){const g=stampGeom(R,n);let s=manual>0?manual:R*0.36;s=Math.min(s,R*0.95);let k=0;while(s>5&&!stampFits(R,n,codes,roots,s,g)&&k++<150)s-=.5;return{size:Math.max(5,s),g}}
+function stampSVG(cx,cy,R,joint,lw,manual){
+  const codes=(joint.welders||[]).map(c=>(c||'').trim()),n=Math.max(1,codes.length),roots=joint.roots||[];
+  const{size,g}=stampFontSize(R,n,codes,roots,manual);
+  let s=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${R}" fill="#fff" stroke="#000" stroke-width="${lw}"/>`;
+  const off=(n===2)?180:-90,st=360/n;
+  if(n>1)for(let i=0;i<n;i++){const a=(off+i*st)*Math.PI/180;s+=`<line x1="${cx.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${(cx+R*Math.cos(a)).toFixed(1)}" y2="${(cy+R*Math.sin(a)).toFixed(1)}" stroke="#000" stroke-width="${(lw*.7).toFixed(1)}"/>`}
+  for(let i=0;i<n;i++){const mid=(off+(i+.5)*st)*Math.PI/180;const tx=cx+g.tR*Math.cos(mid),ty=cy+g.tR*Math.sin(mid)+size*.36;if(roots[i])s+=txt(tx,ty-size*.85,'П.',size*.62,{});s+=txt(tx,ty,codes[i]||'—',size,{})}
+  return s;
+}
+function elLines(e){
+  const l1=(e.dia||'')+'x'+(e.thick||'');
+  if(e.kind==='bend')return[l1,'Отвод '+(e.num||''),clamp(Math.round(+e.angle||0),1,180)+'° L='+(e.len||'')];
+  if(e.kind==='cap')return[l1,'Заглушка '+(e.num||''),'L='+(e.len||'')];
+  if(e.kind==='tee')return[l1,'Тройник '+(e.num||''),'L='+(e.len||'')];
+  if(e.kind==='spool')return[l1,'Катушка '+(e.num||''),'L='+(e.len||'')];
+  return[l1,'Тр N '+(e.num||''),'L='+(e.len||'')];
+}
+function bendIn(P,a,ang,up,R){const dl=(up?-1:1)*rad(clamp(+ang||90,1,180));const nn=N(a),cn=dl>0?nn:{x:-nn.x,y:-nn.y};const C=add(P,cn,R);const p0=Math.atan2(P.y-C.y,P.x-C.x);return{C,R,p0,p1:p0+dl,delta:dl,O:{x:C.x+R*Math.cos(p0+dl),y:C.y+R*Math.sin(p0+dl)},aOut:a+dl,I:P,aIn:a}}
+function bendOut(O,aO,ang,up,R){const dl=(up?-1:1)*rad(clamp(+ang||90,1,180));const nn=N(aO),cn=dl>0?nn:{x:-nn.x,y:-nn.y};const C=add(O,cn,R);const p1=Math.atan2(O.y-C.y,O.x-C.x),p0=p1-dl;return{C,R,p0,p1,delta:dl,O,aOut:aO,I:{x:C.x+R*Math.cos(p0),y:C.y+R*Math.sin(p0)},aIn:aO-dl}}
+function bendMini(e){
+  const R=30,hw=7,b=bendOut({x:96,y:34},0,e.angle,e.dir==='up',R),Ro=R+hw,Ri=R-hw;
+  const at=(r,t)=>({x:b.C.x+r*Math.cos(t),y:b.C.y+r*Math.sin(t)});
+  const oS=at(Ro,b.p0),oE=at(Ro,b.p1),iS=at(Ri,b.p0),iE=at(Ri,b.p1);
+  const lg=Math.abs(b.delta)>Math.PI?1:0,sw=b.delta>0?1:0;
+  let s=`<path d="M${oS.x.toFixed(1)} ${oS.y.toFixed(1)} A${Ro} ${Ro} 0 ${lg} ${sw} ${oE.x.toFixed(1)} ${oE.y.toFixed(1)} L${iE.x.toFixed(1)} ${iE.y.toFixed(1)} A${Ri} ${Ri} 0 ${lg} ${1-sw} ${iS.x.toFixed(1)} ${iS.y.toFixed(1)} Z" fill="var(--surf3)" stroke="var(--gp-deep)" stroke-width="1.6"/>`;
+  s+=`<polygon points="${poly([XF(b.O,0,0,-hw),XF(b.O,0,26,-hw),XF(b.O,0,26,hw),XF(b.O,0,0,hw)])}" fill="var(--surf3)" stroke="var(--gp-deep)" stroke-width="1.6"/>`;
+  s+=`<polygon points="${poly([XF(b.I,b.aIn,0,-hw),XF(b.I,b.aIn,-24,-hw),XF(b.I,b.aIn,-24,hw),XF(b.I,b.aIn,0,hw)])}" fill="none" stroke="var(--sky)" stroke-width="1.4" stroke-dasharray="4 3"/>`;
+  s+=`<text x="8" y="14" font-family="${DOC_FONT}" font-weight="700" font-size="15" fill="var(--accent-text)">${clamp(Math.round(+e.angle||0),1,180)}°</text>`;
+  return `<svg viewBox="0 0 130 116">${s}</svg>`;
+}
+function buildModel(st){
+  const M={polys:[],arcs:[],texts:[],joints:[],prevs:[],welds:[]};
+  const stub=clamp(+st.style.stubLen||100,60,200);
+  const rect=(P,ax,len,w)=>{const a=Math.atan2(ax.y,ax.x),pp=N(a);return[add(P,pp,w/2),add(add(P,ax,len),pp,w/2),add(add(P,ax,len),pp,-w/2),add(P,pp,-w/2)]};
+  if(st.mode==='tee'){
+    const dir=st.tee.dir,ang={up:0,down:180,right:90,left:-90}[dir];
+    const cA=Math.cos(rad(ang)),sA=Math.sin(rad(ang));
+    const T=p=>({x:p.x*cA-p.y*sA,y:p.x*sA+p.y*cA});
+    const RV=v=>({x:v.x*cA-v.y*sA,y:v.x*sA+v.y*cA});
+    const teeLen=200,neck=112,spool=132,BW=PW;
+    const e=st.elements,act=st.tee.welds;
+    M.polys.push([{x:-teeLen/2,y:-HH},{x:-BW/2,y:-HH},{x:-BW/2,y:-(HH+neck)},{x:BW/2,y:-(HH+neck)},{x:BW/2,y:-HH},{x:teeLen/2,y:-HH},{x:teeLen/2,y:HH},{x:-teeLen/2,y:HH}].map(T));
+    M.texts.push({c:T({x:0,y:0}),ax:RV({x:1,y:0}),len:teeLen,wid:PW,lines:elLines(e[1])});
+    const ports={mainLeft:{P:{x:-teeLen/2,y:0},A:{x:-1,y:0},el:0,nb:'left'},mainRight:{P:{x:teeLen/2,y:0},A:{x:1,y:0},el:2,nb:'right'},branch:{P:{x:0,y:-(HH+neck)},A:{x:0,y:-1},el:3,nb:'branch'}};
+    TEE_WELDS.forEach(w=>{
+      const p=ports[w.k],sel=act.includes(w.k),nb=neighborOn(p.nb),show=sel||nb;
+      const pp={x:-p.A.y,y:p.A.x};let endP=p.P;
+      if(show){
+        M.polys.push(rect(p.P,p.A,spool,PW).map(T));
+        M.texts.push({c:T(add(p.P,p.A,spool/2)),ax:RV(p.A),len:spool,wid:PW,lines:elLines(e[p.el])});
+        endP=add(p.P,p.A,spool);
+      }
+      M.welds.push({a:T(add(p.P,pp,HH)),b:T(add(p.P,pp,-HH)),thick:sel});
+      if(sel)M.joints.push({p:T(p.P),ax:RV(p.A),key:w.k});
+      if(nb){
+        M.welds.push({a:T(add(endP,pp,HH)),b:T(add(endP,pp,-HH)),thick:false,prev:true});
+        M.polys.push(rect(endP,p.A,stub,PW).map(T));
+        M.prevs.push({p:T(endP),ax:RV(p.A),label:st.neighbors[p.nb].label});
+      }else if(sel&&st.style.stubs){const t=T(endP),d=RV(p.A);M.polys.push([t,add(t,d,22)])}
+    });
+    return M;
+  }
+  const n=elemCount(),els=st.elements.slice(0,n);
+  const R=clamp(+st.style.bendR||1.9,1.2,3)*PW;
+  const wts=els.map(e=>e.kind==='bend'?0:e.kind==='cap'?0.7:1);
+  const tot=wts.reduce((a,b)=>a+b,0)||1,unit=Math.min(520,780/tot);
+  const nl=neighborOn('left'),nr=neighborOn('right');
+  const addStub=(P,ax,sign,label)=>{const aa=Math.atan2(ax.y,ax.x);M.polys.push(rect(P,ax,sign*stub,PW));M.welds.push({a:add(P,N(aa),HH),b:add(P,N(aa),-HH),thick:false,prev:true});M.prevs.push({p:P,ax,label})};
+  const drawStraight=(P,a,e,len,idx)=>{
+    const ax=D(a);
+    if(e.kind==='cap'){
+      const dome=HH*.6,first=idx===0,b0=first?dome:0,b1=first?len:len-dome;
+      const p1=XF(P,a,b1,-HH),p2=XF(P,a,b1,HH),p3=XF(P,a,b0,HH),p4=XF(P,a,b0,-HH);
+      const ctrl=first?XF(P,a,-dome,0):XF(P,a,len+dome,0);
+      M.polys.push({curve:first?`M${p1.x.toFixed(1)} ${p1.y.toFixed(1)} L${p2.x.toFixed(1)} ${p2.y.toFixed(1)} L${p3.x.toFixed(1)} ${p3.y.toFixed(1)} Q${ctrl.x.toFixed(1)} ${ctrl.y.toFixed(1)} ${p4.x.toFixed(1)} ${p4.y.toFixed(1)} Z`:`M${p4.x.toFixed(1)} ${p4.y.toFixed(1)} L${p1.x.toFixed(1)} ${p1.y.toFixed(1)} Q${ctrl.x.toFixed(1)} ${ctrl.y.toFixed(1)} ${p2.x.toFixed(1)} ${p2.y.toFixed(1)} L${p3.x.toFixed(1)} ${p3.y.toFixed(1)} Z`,pts:[p1,p2,p3,p4,first?XF(P,a,0,0):XF(P,a,len,0)]});
+      M.texts.push({c:XF(P,a,(b0+b1)/2,0),ax,len:Math.abs(b1-b0),wid:PW,lines:elLines(e)});
+    }else{
+      M.polys.push(rect(P,ax,len,PW));
+      M.texts.push({c:add(P,ax,len/2),ax,len,wid:PW,lines:elLines(e)});
+    }
+    return add(P,ax,len);
+  };
+  const drawBend=(b,e)=>{M.arcs.push(b);M.texts.push({bend:b,lines:elLines(e)})};
+  const outletFirst=els[0].kind==='bend'&&els.slice(1).some(x=>x.kind!=='bend');
+  if(outletFirst){
+    const O={x:0,y:0},b=bendOut(O,0,els[0].angle,els[0].dir==='up',R);
+    drawBend(b,els[0]);
+    if(nl)addStub(b.I,D(b.aIn),-1,st.neighbors.left.label);
+    M.welds.push({a:add(O,N(0),HH),b:add(O,N(0),-HH),thick:true});
+    M.joints.push({p:O,ax:{x:1,y:0},key:'j0'});
+    let P=O,a=0;
+    for(let i=1;i<n;i++){
+      if(els[i].kind==='bend'){const bb=bendIn(P,a,els[i].angle,els[i].dir==='up',R);drawBend(bb,els[i]);P=bb.O;a=bb.aOut}
+      else P=drawStraight(P,a,els[i],wts[i]*unit,i);
+      if(i<n-1){M.welds.push({a:add(P,N(a),HH),b:add(P,N(a),-HH),thick:true});M.joints.push({p:P,ax:D(a),key:'j'+i})}
+    }
+    if(nr)addStub(P,D(a),1,st.neighbors.right.label);
+  }else{
+    let P={x:0,y:0},a=0;
+    if(nl)addStub(P,D(a),-1,st.neighbors.left.label);
+    for(let i=0;i<n;i++){
+      if(els[i].kind==='bend'){const b=bendIn(P,a,els[i].angle,els[i].dir==='up',R);drawBend(b,els[i]);P=b.O;a=b.aOut}
+      else P=drawStraight(P,a,els[i],wts[i]*unit,i);
+      if(i<n-1){M.welds.push({a:add(P,N(a),HH),b:add(P,N(a),-HH),thick:true});M.joints.push({p:P,ax:D(a),key:'j'+i})}
+    }
+    if(nr)addStub(P,D(a),1,st.neighbors.right.label);
+  }
+  return M;
+}
+const PAGE_W=1123,MG=44,INNER=PAGE_W-MG*2,GEO_TOP=352;
+function aabb(pts){return{x0:Math.min(...pts.map(p=>p.x)),y0:Math.min(...pts.map(p=>p.y)),x1:Math.max(...pts.map(p=>p.x)),y1:Math.max(...pts.map(p=>p.y))}}
+function ov(a,b){const w=Math.min(a.x1,b.x1)-Math.max(a.x0,b.x0),h=Math.min(a.y1,b.y1)-Math.max(a.y0,b.y0);return(w>0&&h>0)?w*h:0}
+function buildDoc(st,forExport){
+  syncArrays();
+  const lw=clamp(+st.style.lineW||4,2,8),R=clamp(+st.style.stampR||46,26,66),jf=clamp(+st.style.jointFont||32,20,44);
+  const manual=st.style.stampAuto?0:clamp(+st.style.stampFont||18,6,44);
+  const M=buildModel(st);
+  const pts=[];
+  M.polys.forEach(p=>{if(Array.isArray(p))pts.push(...p);else pts.push(...p.pts)});
+  M.arcs.forEach(b=>{for(let k=0;k<=24;k++){const t=b.p0+(b.p1-b.p0)*k/24;pts.push({x:b.C.x+(b.R+HH)*Math.cos(t),y:b.C.y+(b.R+HH)*Math.sin(t)});pts.push({x:b.C.x+(b.R-HH)*Math.cos(t),y:b.C.y+(b.R-HH)*Math.sin(t)})}});
+  M.welds.forEach(w=>{pts.push(w.a,w.b)});
+  if(!pts.length)pts.push({x:0,y:0},{x:100,y:100});
+  const bb=aabb(pts),bw=Math.max(1,bb.x1-bb.x0),bh=Math.max(1,bb.y1-bb.y0);
+  const sc=Math.min(INNER/bw,500/bh,1.15);
+  const ox=MG+(INNER-bw*sc)/2-bb.x0*sc,oy=GEO_TOP-bb.y0*sc;
+  const T=p=>({x:ox+p.x*sc,y:oy+p.y*sc});
+  let g='';
+  g+=txt(PAGE_W/2,68,st.header.branch||'',34,{maxW:INNER});
+  g+=txt(PAGE_W/2,108,st.header.mg||'',30,{maxW:INNER});
+  g+=txt(PAGE_W/2,146,st.header.pk||'',30,{maxW:INNER});
+  g+=`<line x1="${MG}" y1="164" x2="${PAGE_W-MG}" y2="164" stroke="#000" stroke-width="1.6"/>`;
+  g+=txt(PAGE_W/2,196,'Схема сварных соединений',23,{maxW:560});
+  g+=txt(MG+2,204,st.header.date||'',30,{anchor:'start',maxW:300});
+  g+=txt(MG+2,238,'t='+(st.header.temp||''),27,{anchor:'start',maxW:300});
+  g+=txt(MG+2,270,'Х.Г.',25,{anchor:'start',maxW:200});
+  if(st.style.arrow){const ay=292,x1=MG,x2=MG+168,left=st.header.flow==='left';g+=`<line x1="${x1+10}" y1="${ay}" x2="${x2-10}" y2="${ay}" stroke="#000" stroke-width="4.5" stroke-linecap="round"/>`;g+=left?`<path d="M${x1} ${ay} l16 -8 l0 16 z"/>`:`<path d="M${x2} ${ay} l-16 -8 l0 16 z"/>`}
+  const obstacles=[];
+  M.polys.forEach(p=>{
+    if(Array.isArray(p)){const q=p.map(T);if(p.length>2){g+=`<polygon points="${poly(q)}" fill="#fff" stroke="#000" stroke-width="${lw}"/>`;obstacles.push(aabb(q))}else{g+=`<line x1="${q[0].x.toFixed(1)}" y1="${q[0].y.toFixed(1)}" x2="${q[1].x.toFixed(1)}" y2="${q[1].y.toFixed(1)}" stroke="#000" stroke-width="${lw}"/>`}}
+    else{const q=p.pts.map(T);g+=`<path d="${p.curve}" transform="translate(${ox.toFixed(2)} ${oy.toFixed(2)}) scale(${sc.toFixed(4)})" fill="#fff" stroke="#000" stroke-width="${(lw/sc).toFixed(2)}"/>`;obstacles.push(aabb(q))}
+  });
+  M.arcs.forEach(b=>{
+    const C=T(b.C),Rr=b.R*sc,Hr=HH*sc,Ro=Rr+Hr,Ri=Math.max(4,Rr-Hr);
+    const at=(r,t)=>({x:C.x+r*Math.cos(t),y:C.y+r*Math.sin(t)});
+    const oS=at(Ro,b.p0),oE=at(Ro,b.p1),iS=at(Ri,b.p0),iE=at(Ri,b.p1);
+    const lg=Math.abs(b.delta)>Math.PI?1:0,sw=b.delta>0?1:0;
+    g+=`<path d="M${oS.x.toFixed(1)} ${oS.y.toFixed(1)} A${Ro.toFixed(1)} ${Ro.toFixed(1)} 0 ${lg} ${sw} ${oE.x.toFixed(1)} ${oE.y.toFixed(1)} L${iE.x.toFixed(1)} ${iE.y.toFixed(1)} A${Ri.toFixed(1)} ${Ri.toFixed(1)} 0 ${lg} ${1-sw} ${iS.x.toFixed(1)} ${iS.y.toFixed(1)} Z" fill="#fff" stroke="#000" stroke-width="${lw}"/>`;
+    for(let k=0;k<12;k++){const t0=b.p0+(b.p1-b.p0)*k/12,t1=b.p0+(b.p1-b.p0)*(k+1)/12;obstacles.push(aabb([at(Ro,t0),at(Ro,t1),at(Ri,t0),at(Ri,t1)]))}
+  });
+  M.welds.forEach(w=>{const a=T(w.a),b=T(w.b);g+=`<line x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" stroke="#000" stroke-width="${w.thick?lw*1.8:(w.prev?lw*1.15:lw)}"/>`});
+  M.texts.forEach(td=>{
+    const lines=td.lines.filter(s=>String(s||'').trim()!=='');
+    if(!lines.length)return;
+    if(td.bend){
+      const b=td.bend,C=T(b.C),Rr=b.R*sc,Hr=HH*sc,pad=Math.max(3,Hr*.1);
+      const pm=(b.p0+b.p1)/2,nv={x:Math.cos(pm),y:Math.sin(pm)};
+      let tan=b.delta>0?{x:-Math.sin(pm),y:Math.cos(pm)}:{x:Math.sin(pm),y:-Math.cos(pm)};
+      let ta=Math.atan2(tan.y,tan.x);if(Math.cos(ta)<-1e-6)ta+=Math.PI;
+      let fs=Math.min(26,Hr*.5),n=lines.length,maxW=0,Rc=0;
+      for(let it=0;it<26;it++){
+        const bH=2*fs;Rc=Rr-Hr+pad+bH;
+        const aM=Math.sqrt(Math.max(0,(Rr+Hr-pad)*(Rr+Hr-pad)-(Rc+bH)*(Rc+bH)));
+        maxW=2*aM*.94;if(maxW>=Math.min(150,Hr*2.6)||fs<=9)break;fs-=1;
+      }
+      const step=fs*1.12;
+      lines.forEach((s,k)=>{const off=(k-(n-1)/2)*step+fs*.35;g+=txt(C.x+nv.x*(Rc+off),C.y+nv.y*(Rc+off),s,fs,{maxW,rot:deg(ta)})});
+      return;
+    }
+    const c=T(td.c),ax=td.ax,L=td.len*sc,W=td.wid*sc;
+    let ta=Math.atan2(ax.y,ax.x);if(Math.cos(ta)<-1e-6)ta+=Math.PI;
+    const pp=N(ta),n=lines.length;
+    const step=Math.min(30,(W-8)/n),fs=Math.min(28,step*.92),maxW=Math.max(24,L-12);
+    lines.forEach((s,k)=>{const off=(k-(n-1)/2)*step+fs*.35;g+=txt(c.x+pp.x*off,c.y+pp.y*off,s,fs,{maxW,rot:deg(ta)})});
+  });
+  const placed=[];let maxBottom=oy+bb.y1*sc;
+  const GAP=24,halfW=HH*sc;
+  const scoreBox=bx=>{let s=0;
+    if(bx.x0<MG)s+=(MG-bx.x0)*8;
+    if(bx.x1>PAGE_W-MG)s+=(bx.x1-(PAGE_W-MG))*8;
+    if(bx.y0<GEO_TOP-46)s+=(GEO_TOP-46-bx.y0)*8;
+    obstacles.forEach(o=>{s+=ov(bx,o)*.05});placed.forEach(p=>{s+=ov(bx,p)*.12});return s};
+  const circleBox=(cx,cy,r)=>({x0:cx-r,y0:cy-r,x1:cx+r,y1:cy+r});
+  const textBox=(cx,cy,w,fs,cap)=>({x0:cx-w/2,y0:cy-fs,x1:cx+w/2,y1:cy+(cap?24:fs*.3)});
+  M.joints.forEach(j=>{
+    const p=T(j.p),ax=j.ax,pp=N(Math.atan2(ax.y,ax.x));
+    const joint=st.joints[j.key];if(!joint)return;
+    const base=halfW+GAP+R;let best=null;
+    [1,-1].forEach(sgn=>{[base,base+44,base+96,base+156].forEach(dist=>{[0,-46,46,-92,92].forEach(shift=>{
+      const cx=p.x+pp.x*dist*sgn+ax.x*shift,cy=p.y+pp.y*dist*sgn+ax.y*shift;
+      const bx=circleBox(cx,cy,R);const s2=scoreBox(bx)+Math.abs(shift)*.35+(dist-base)*.22;
+      if(!best||s2<best.s)best={s:s2,cx,cy,bx}})})});
+    if(!best)return;
+    placed.push(best.bx);
+    const name=(joint.label||'').trim();let lb=null;
+    if(name){
+      const fs=jf,wd=tw(name,fit(name,190,fs));
+      [{x:best.cx,y:best.cy-R-12},{x:best.cx,y:best.cy+R+26},{x:p.x,y:p.y-halfW-14},{x:p.x,y:p.y+halfW+30},
+       {x:best.cx-R-wd/2-14,y:best.cy+6},{x:best.cx+R+wd/2+14,y:best.cy+6}].forEach(c=>{
+        const bx=textBox(c.x,c.y,wd,fs,false);const s=scoreBox(bx);if(!lb||s<lb.s)lb={s,x:c.x,y:c.y,bx,wd,fs}});
+      if(lb){placed.push(lb.bx);g+=txt(lb.x,lb.y,name,lb.fs,{maxW:190});maxBottom=Math.max(maxBottom,lb.bx.y1)}
+    }
+    const dx=best.cx-p.x,dy=best.cy-p.y,dd=Math.hypot(dx,dy);
+    if(dd>base+6){const ux=dx/dd,uy=dy/dd;g+=`<line x1="${(p.x+ux*6).toFixed(1)}" y1="${(p.y+uy*6).toFixed(1)}" x2="${(best.cx-ux*R).toFixed(1)}" y2="${(best.cy-uy*R).toFixed(1)}" stroke="#000" stroke-width="1.3"/>`}
+    g+=stampSVG(best.cx,best.cy,R,joint,lw,manual);
+    maxBottom=Math.max(maxBottom,best.cy+R);
+  });
+  M.prevs.forEach(pv=>{
+    const p=T(pv.p),ax=pv.ax,pp=N(Math.atan2(ax.y,ax.x));
+    const nm=(pv.label||'').trim(),fs=jf*.82,capFs=13;
+    const w=Math.max(nm?tw(nm,fit(nm,170,fs)):0,tw('ранее сварен',capFs));
+    let best=null;
+    [1,-1].forEach(sgn=>{[halfW+30,halfW+66,halfW+108].forEach(dist=>{[0,-40,40].forEach(shift=>{
+      const cx=p.x+pp.x*dist*sgn+ax.x*shift,cy=p.y+pp.y*dist*sgn+ax.y*shift;
+      const bx=textBox(cx,cy,w,fs,true);const s=scoreBox(bx)+Math.abs(shift)*.3+(dist-(halfW+30))*.2;
+      if(!best||s<best.s)best={s,cx,cy,bx}})})});
+    if(!best)return;
+    const cx=clamp(best.cx,MG+w/2+2,PAGE_W-MG-w/2-2);
+    placed.push(textBox(cx,best.cy,w,fs,true));
+    if(nm)g+=txt(cx,best.cy,nm,fs,{maxW:170});
+    g+=txt(cx,best.cy+20,'ранее сварен',capFs,{maxW:170});
+    maxBottom=Math.max(maxBottom,best.cy+24);
+  });
+  if(st.style.guides&&!forExport){placed.forEach(b=>{g+=`<rect x="${b.x0.toFixed(1)}" y="${b.y0.toFixed(1)}" width="${(b.x1-b.x0).toFixed(1)}" height="${(b.y1-b.y0).toFixed(1)}" fill="none" stroke="#29ABE2" stroke-width="1" stroke-dasharray="4 3" opacity=".8"/>`})}
+  const fTop=maxBottom+52,colR=MG+566,colRW=PAGE_W-MG-colR;
+  g+=txt(MG+2,fTop,'Сварщики:',27,{anchor:'start',maxW:500});
+  g+=txt(colR,fTop,'Монтажники:',27,{anchor:'start',maxW:colRW});
+  const used=usedCodes(),wList=S.welders.filter(w=>(w.code||'').trim()&&used.has(w.code.trim()));
+  const fList=S.crew.fitters.map(s=>String(s||'').trim()).filter(Boolean);
+  const rows=Math.max(1,wList.length,fList.length),listTop=fTop+40;
+  if(!wList.length)g+=txt(MG+2,listTop,'— не назначены —',20,{anchor:'start',maxW:510});
+  wList.forEach((w,i)=>{g+=txt(MG+2,listTop+i*32,(i+1)+'. '+(w.name||'')+(w.name?' — ':'')+w.code,23,{anchor:'start',maxW:510})});
+  if(!fList.length)g+=txt(colR,listTop,'— не назначены —',20,{anchor:'start',maxW:colRW});
+  fList.forEach((f,i)=>{g+=txt(colR,listTop+i*32,(i+1)+'. '+f,25,{anchor:'start',maxW:colRW})});
+  const fBottom=listTop+(rows-1)*32,sY=fBottom+66;
+  g+=txt(MG+2,sY,'Схему составил:',27,{anchor:'start',maxW:520});
+  g+=txt(MG+2,sY+44,st.crew.position||'',26,{anchor:'start',maxW:290});
+  if(st.crew.sign)g+=`<image x="${MG+300}" y="${sY-4}" width="290" height="62" preserveAspectRatio="xMidYMid meet" href="${st.crew.sign}"/>`;
+  g+=`<line x1="${MG+296}" y1="${sY+52}" x2="${MG+596}" y2="${sY+52}" stroke="#000" stroke-width="1.4"/>`;
+  g+=txt(MG+622,sY+44,st.crew.name||'',29,{anchor:'start',maxW:PAGE_W-MG-(MG+622)});
+  let H=sY+44+34+MG;
+  const src=(st.source||'').trim();
+  if(src){H+=26;g+=txt(MG+2,H-14,'Справочник: '+src+' · данные хранятся только на этом устройстве',13,{anchor:'start',maxW:INNER})}
+  H=Math.ceil(H);
+  const portrait=st.style.orient==='portrait';
+  const outW=portrait?794:PAGE_W,k=outW/PAGE_W,outH=Math.ceil(H*k);
+  const body=portrait?`<g transform="scale(${k.toFixed(5)})">${g}</g>`:g;
+  return{svg:`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${outW} ${outH}" width="${outW}" height="${outH}" preserveAspectRatio="xMidYMid meet"><rect width="${outW}" height="${outH}" fill="#fff"/>${body}</svg>`,w:outW,h:outH};
+}
+function field(l,p,v,ph,num){return `<label class="f"><span>${l}</span><input type="text" data-path="${p}"${num?' data-num="1" inputmode="decimal"':''} value="${esc(v)}" placeholder="${esc(ph||'')}" autocomplete="off"></label>`}
+function sel(l,p,v,opts,st){return `<label class="f"><span>${l}</span><select data-path="${p}"${st?' data-structural="1"':''}>${opts.map(o=>`<option value="${esc(o[0])}"${String(o[0])===String(v)?' selected':''}>${esc(o[1])}</option>`).join('')}</select></label>`}
+function toggle(l,p,on,structural){return `<label class="tg"><span>${l}</span><input type="checkbox" data-path="${p}"${on?' checked':''}${structural?' data-structural="1"':''}><i></i></label>`}
+function elemTitle(i){if(S.mode==='pair')return 'Деталь '+(i+1);if(S.mode==='spool')return['Труба слева','Труба','Труба справа'][i];return['Катушка слева · стык 1','Тройник','Катушка справа · стык 2','Катушка ответвления'][i]}
+function welderRowsHTML(){
+  const q=wSearch.trim().toLowerCase(),idx=[];
+  S.welders.forEach((w,i)=>{if(!q||((w.name+' '+w.code+' '+w.unit+' '+w.method).toLowerCase().includes(q)))idx.push(i)});
+  if(!idx.length)return '<div class="empty">Ничего не найдено по запросу.</div>';
+  const now=new Date();
+  return idx.map(i=>{
+    const w=S.welders[i];
+    const tags=[];
+    if(w.demo)tags.push('<span class="metatag demo">ДЕМО</span>');
+    const u=shortUnit(w.unit);if(u)tags.push(`<span class="metatag" title="${esc(w.unit)}">${esc(u)}</span>`);
+    if(w.method)tags.push(`<span class="metatag">${esc(w.method)}</span>`);
+    if(w.grade)tags.push(`<span class="metatag">${esc(w.grade)} разряд</span>`);
+    const dt=parseDate(w.valid);
+    if(dt)tags.push(`<span class="metatag ${dt<now?'exp':'valid'}">${dt<now?'просрочено ':'до '}${fmtDate(dt)}</span>`);
+    else if(w.valid)tags.push(`<span class="metatag">${esc(w.valid)}</span>`);
+    if(!tags.length)tags.push('<span class="metatag mute">доп. данные не заполнены</span>');
+    return `<div class="wrow w" data-i="${i}">
+      <button class="grip a-grip" data-grip="1"${q?' disabled':''} title="Перетащить">⋮⋮</button>
+      <label class="f a-code"><span>Клеймо</span><input type="text" data-path="welders.${i}.code" data-dir="1" value="${esc(w.code)}" placeholder="A1B2" autocomplete="off"></label>
+      <label class="f a-name"><span>Фамилия И.О.</span><input type="text" data-path="welders.${i}.name" data-dir="1" value="${esc(w.name)}" placeholder="Фамилия И.О." autocomplete="off"></label>
+      <button class="mini inf a-info" data-act="detw" data-i="${i}" title="Карточка сварщика">i</button>
+      <button class="mini a-del" data-act="delw" data-i="${i}" title="Удалить">✕</button>
+      <div class="wmeta">${tags.join('')}<span class="sp"></span>
+        <button class="mini mv" data-act="movew" data-i="${i}" data-d="-1" title="Выше">↑</button>
+        <button class="mini mv" data-act="movew" data-i="${i}" data-d="1" title="Ниже">↓</button>
+      </div>
+    </div>`}).join('');
+}
+function fitterRowsHTML(){
+  const q=fSearch.trim().toLowerCase(),idx=[];
+  S.fittersDir.forEach((f,i)=>{if(!q||((f.name+' '+f.unit).toLowerCase().includes(q)))idx.push(i)});
+  if(!idx.length)return '<div class="empty">Ничего не найдено по запросу.</div>';
+  return idx.map(i=>{
+    const f=S.fittersDir[i];
+    const tags=[];
+    if(f.demo)tags.push('<span class="metatag demo">ДЕМО</span>');
+    const u=shortUnit(f.unit);if(u)tags.push(`<span class="metatag">${esc(u)}</span>`);
+    if(!tags.length)tags.push('<span class="metatag mute">участок не указан</span>');
+    return `<div class="wrow f" data-i="${i}">
+      <label class="f a-name"><span>Фамилия И.О.</span><input type="text" data-path="fittersDir.${i}.name" data-fdir="1" value="${esc(f.name)}" placeholder="Фамилия И.О." autocomplete="off"></label>
+      <button class="mini inf a-info" data-act="detf" data-i="${i}" title="Карточка">i</button>
+      <button class="mini a-del" data-act="delf" data-i="${i}" title="Удалить">✕</button>
+      <div class="wmeta">${tags.join('')}<span class="sp"></span>
+        <button class="mini mv" data-act="movef" data-i="${i}" data-d="-1">↑</button>
+        <button class="mini mv" data-act="movef" data-i="${i}" data-d="1">↓</button>
+      </div>
+    </div>`}).join('');
+}
+function renderWelderList(){const el=$('#wlist');if(el)el.innerHTML=welderRowsHTML();const c=$('#wcount');if(c){c.textContent=S.welders.length;c.classList.toggle('zero',!S.welders.length)}}
+function renderFitterList(){const el=$('#flist');if(el)el.innerHTML=fitterRowsHTML();const c=$('#fcount');if(c){c.textContent=S.fittersDir.length;c.classList.toggle('zero',!S.fittersDir.length)}}
+function jointCardHTML(key,title,tag){
+  const j=S.joints[key],cnt=j.welders.length;
+  const opt=S.welders.map(w=>({c:(w.code||'').trim(),n:w.name||''})).filter(o=>o.c);
+  const rows=j.welders.map((cur,k)=>{const c=(cur||'').trim();const known=opt.some(o=>o.c===c);const list=known||!c?opt:opt.concat([{c,n:''}]);
+    return `<div class="wz-row"><span class="wz-i">${k+1}</span><select data-path="joints.${key}.welders.${k}"><option value=""${!c?' selected':''}>— не указан —</option>${list.map(o=>`<option value="${esc(o.c)}"${o.c===c?' selected':''}>${esc(o.c)}${o.n?' — '+esc(o.n):''}</option>`).join('')}</select><label class="rootchk${j.roots[k]?' on':''}" title="Подвар (П.) выполняет это клеймо"><input type="checkbox" data-root="${key}.${k}"${j.roots[k]?' checked':''}><i></i></label><button class="trash" data-act="deljw" data-key="${key}" data-k="${k}"${cnt<=1?' disabled':''}>${TRASH}</button></div>`}).join('');
+  const manual=S.style.stampAuto?0:clamp(+S.style.stampFont||18,6,44);
+  const noDir=!opt.length?`<div class="hint" style="margin:0 0 8px">Справочник пуст — клейма выбрать нельзя. Импортируйте реестр или добавьте сварщика вручную.</div>`:'';
+  return `<div class="card j"><h5><span class="n">${tag}</span>${esc(title)}<span class="mini-stamp" data-mini="${key}"><svg viewBox="0 0 44 44">${stampSVG(22,22,20,j,1.6,manual)}</svg></span></h5>${field('Номер стыка','joints.'+key+'.label',j.label,'10КП / 20Л / 7')}<div class="wzone"><div class="wz-head"><span>Сварщики</span><span class="sep"></span><b>${cnt}</b><span class="ptag">П. = подвар</span></div>${noDir}<div class="wz-rows">${rows}</div><button class="addb" data-act="addjw" data-key="${key}"${cnt>=MAX_W?' disabled':''}>＋ Добавить сварщика на стык</button></div></div>`;
+}
+function fittersHTML(){
+  const names=S.fittersDir.map(f=>f.name.trim()).filter(Boolean);
+  const rows=S.crew.fitters.map((cur,k)=>{const c=String(cur||'').trim();const known=names.includes(c);const list=known||!c?names:names.concat([c]);
+    return `<div class="wz-row"><span class="wz-i">${k+1}</span><select data-path="crew.fitters.${k}"><option value=""${!c?' selected':''}>— не указан —</option>${list.map(n=>`<option value="${esc(n)}"${n===c?' selected':''}>${esc(n)}</option>`).join('')}</select><button class="trash" data-act="delfs" data-k="${k}"${S.crew.fitters.length<=1?' disabled':''}>${TRASH}</button></div>`}).join('');
+  const noDir=!names.length?`<div class="hint" style="margin:0 0 8px">Справочник монтажников пуст — импортируйте список или добавьте вручную ниже.</div>`:'';
+  return `<div class="wzone"><div class="wz-head"><span>Монтажники на схеме</span><span class="sep"></span><b>${S.crew.fitters.filter(x=>String(x||'').trim()).length}</b></div>${noDir}<div class="wz-rows">${rows}</div><button class="addb" data-act="addfs">＋ Добавить монтажника на схему</button></div>`;
+}
+function emptyDir(kind){
+  const isW=kind==='welders';
+  return `<div class="emptybig">
+    <div class="ic">${isW?'🛡':'👷'}</div>
+    <h6>Справочник ${isW?'сварщиков':'монтажников'} пуст</h6>
+    <p>Персональные данные сотрудников не распространяются вместе с приложением.<br>Загрузите свой реестр — он останется только на этом устройстве.</p>
+    <div class="pacts">
+      <button class="tbtn imp big" data-act="imp" data-target="${kind}">📥 Импорт Excel</button>
+      <button class="tbtn big" data-act="${isW?'addw':'addf'}">＋ Вручную</button>
+    </div>
+    <button class="addb" style="margin-top:8px" data-act="demo" data-target="${kind}">Загрузить демо-набор (без реальных ФИО)</button>
+  </div>`;
+}
+function dirTools(target){
+  return `<div class="dirtools">
+    <button class="tbtn sky sm" data-act="exp" data-target="${target}" data-fmt="csv">⬇ CSV</button>
+    <button class="tbtn sky sm" data-act="exp" data-target="${target}" data-fmt="json">⬇ JSON</button>
+    <button class="tbtn sm" data-act="demo" data-target="${target}">Демо-набор</button>
+    <button class="tbtn sm" data-act="clear" data-target="${target}">🗑 Очистить</button>
+  </div>`;
+}
+function renderPanel(){
+  syncArrays();
+  const ne=elemCount();let elemCards='';
+  for(let i=0;i<ne;i++){
+    const e=S.elements[i];let extra='';
+    if(S.mode==='pair')extra=sel('Тип детали','elements.'+i+'.kind',e.kind,[['pipe','Труба'],['bend','Отвод'],['cap','Заглушка']],true);
+    if(e.kind==='bend')extra+=`<div class="bendrow"><div class="bfields"><div class="g2">${field('Угол, °','elements.'+i+'.angle',e.angle,'90',true)}${sel('Плоскость','elements.'+i+'.dir',e.dir,[['down','Вниз'],['up','Вверх']],true)}</div></div><div class="bendmini" data-bmini="${i}">${bendMini(e)}<div class="cap">ПОВОРОТ ${clamp(Math.round(+e.angle||0),1,180)}°</div></div></div>`;
+    const dims=`<div class="g2">${field('Ø диаметр, мм','elements.'+i+'.dia',e.dia,'1420')}${field('S толщина, мм','elements.'+i+'.thick',e.thick,'18,7')}</div><div class="g2">${field('Номер','elements.'+i+'.num',e.num,'2333')}${field('Длина L, мм','elements.'+i+'.len',e.len,'1500')}</div>`;
+    elemCards+=`<div class="card"><h5><span class="n">${i+1}</span>${esc(elemTitle(i))}<span class="kd">${esc(KIND_NAME[e.kind])}</span></h5>${extra}${dims}</div>`;
+  }
+  let teeBlock='',jointCards='';
+  if(S.mode==='tee'){
+    teeBlock=`<label class="f"><span>Сторона ответвления</span></label><div class="dirgrid">${['up','down','left','right'].map(d=>`<button class="dirbtn${S.tee.dir===d?' on':''}" data-act="teedir" data-d="${d}">${DIRICON[d]}<span>${{up:'Вверх',down:'Вниз',left:'Влево',right:'Вправо'}[d]}</span></button>`).join('')}</div>
+      <label class="f"><span>Какие стыки варим</span></label>
+      <div class="weldpick">${TEE_WELDS.map(w=>`<label class="weldchk${S.tee.welds.includes(w.k)?' on':''}"><input type="checkbox" data-weld="${w.k}"${S.tee.welds.includes(w.k)?' checked':''}><span class="box"></span><span>${w.t}</span><span class="tag">${w.tag}</span></label>`).join('')}</div>
+      <div class="hint">Катушка рисуется у каждого варимого стыка. У невыбранного — только если указан ранее сваренный стык.</div>`;
+    TEE_WELDS.forEach(w=>{if(S.tee.welds.includes(w.k))jointCards+=jointCardHTML(w.k,w.t,w.tag)});
+  }else if(S.mode==='spool'){jointCards=jointCardHTML('j0','Стык 1 — левый','СТЫК 1')+jointCardHTML('j1','Стык 2 — правый','СТЫК 2')}
+  else{jointCards=jointCardHTML('j0','Стык между деталями','СТЫК 1')}
+  const nbSides=[['left','Ранее сваренный стык слева'],['right','Ранее сваренный стык справа']];
+  if(S.mode==='tee')nbSides.push(['branch','Ранее сваренный стык на ответвлении']);
+  const nbBlock=nbSides.map(([side,title])=>{const nb=S.neighbors[side];return `<div class="nb">${toggle(title,'neighbors.'+side+'.on',nb.on,true)}${nb.on?field('Номер стыка','neighbors.'+side+'.label',nb.label,'10КП'):''}</div>`}).join('');
+  const chev='<svg class="chevs" width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  const wBody=S.welders.length?`
+      <div class="wsearch"><input type="text" id="wq" placeholder="Поиск по ФИО, клейму, участку…" value="${esc(wSearch)}" autocomplete="off"></div>
+      <div id="wlist">${welderRowsHTML()}</div>
+      <div class="pacts"><button class="tbtn imp big" data-act="imp" data-target="welders">📥 Импорт Excel</button><button class="tbtn big" data-act="addw">＋ Вручную</button></div>
+      ${dirTools('welders')}`:emptyDir('welders');
+  const fBody=S.fittersDir.length?`
+      <div class="wsearch"><input type="text" id="fq" placeholder="Поиск по ФИО или участку…" value="${esc(fSearch)}" autocomplete="off"></div>
+      <div id="flist">${fitterRowsHTML()}</div>
+      <div class="pacts"><button class="tbtn imp big" data-act="imp" data-target="fitters">📥 Импорт Excel</button><button class="tbtn big" data-act="addf">＋ Вручную</button></div>
+      ${dirTools('fitters')}`:emptyDir('fitters');
+  $('#panel').innerHTML=`
+  <details class="sec" open><summary><span class="dot"></span>ШАПКА ДОКУМЕНТА${chev}</summary><div class="body">
+      ${field('Филиал · верхняя строка','header.branch',S.header.branch,'Лонг-Юганское ЛПУМГ')}
+      ${field('Магистраль','header.mg',S.header.mg,'МГ "Уренгой-Петровск"')}
+      ${field('Пикетаж','header.pk',S.header.pk,'325,9-327,4 км')}
+      <div class="g2">${field('Дата','header.date',S.header.date,'03.08.26')}${field('Температура t','header.temp',S.header.temp,'+29')}</div>
+      ${sel('Ход газа (Х.Г.)','header.flow',S.header.flow,[['left','← справа налево'],['right','→ слева направо']])}
+  </div></details>
+  <details class="sec sky" open><summary><span class="dot"></span>КОНФИГУРАЦИЯ СХЕМЫ${chev}</summary><div class="body">
+      <div class="chips">${Object.keys(MODES).map(m=>`<button class="chip${S.mode===m?' on':''}" data-act="mode" data-m="${m}">${MODES[m].title}<small>${MODES[m].sub}</small></button>`).join('')}</div>
+      ${teeBlock}${elemCards}
+  </div></details>
+  <details class="sec sky"><summary><span class="dot"></span>РАНЕЕ СВАРЕННЫЕ СТЫКИ${chev}</summary><div class="body">${nbBlock}</div></details>
+  <details class="sec sky" open><summary><span class="dot"></span>СТЫКИ И КЛЕЙМА<span class="cnt">${activeJointKeys().length}</span>${chev}</summary><div class="body">${jointCards}</div></details>
+  <details class="sec weld" open><summary><span class="dot"></span>СПРАВОЧНИК СВАРЩИКОВ<span class="cnt${S.welders.length?'':' zero'}" id="wcount">${S.welders.length}</span>${chev}</summary><div class="body">${wBody}</div></details>
+  <details class="sec ok" open><summary><span class="dot"></span>МОНТАЖНИКИ<span class="cnt${S.fittersDir.length?'':' zero'}" id="fcount">${S.fittersDir.length}</span>${chev}</summary><div class="body">
+      ${fittersHTML()}<div style="height:11px"></div>${fBody}
+  </div></details>
+  <details class="sec ok" open><summary><span class="dot"></span>ОТВЕТСТВЕННЫЙ И ПОДПИСЬ${chev}</summary><div class="body">
+      ${field('Должность ответственного','crew.position',S.crew.position,'Мастер УАВР')}
+      ${field('Фамилия И.О. ответственного','crew.name',S.crew.name,'введите локально')}
+      <label class="f" style="margin-bottom:5px"><span>Подпись — пальцем или мышью</span></label>
+      <div class="sigbox"><canvas id="sig"></canvas><span class="sighint"${S.crew.sign?' style="display:none"':''}>распишитесь здесь</span><button class="sigclr" data-act="clrSig">Очистить</button></div>
+  </div></details>
+  <details class="sec weld"><summary><span class="dot"></span>ПРИВАТНОСТЬ И ИСТОЧНИК${chev}</summary><div class="body">
+      <div class="hint" style="margin-bottom:10px">Приложение поставляется <b>с пустыми справочниками</b>. Всё, что вы импортируете, хранится в localStorage этого устройства и никуда не отправляется — сервера у приложения нет.</div>
+      ${field('Источник данных (печатается внизу схемы)','source',S.source,'Реестр НАКС (naks.ru)')}
+      <div class="pacts">
+        <button class="tbtn big" data-act="purge">🧹 Стереть локальные данные</button>
+        <button class="tbtn sky big" data-act="backup">⬇ Резервная копия</button>
+      </div>
+      <div class="hint" style="margin:10px 0 0">Старые версии кэша со списками сотрудников удалены при запуске: <b>${purged}</b> записей.</div>
+  </div></details>
+  <details class="sec"><summary><span class="dot"></span>ЖУРНАЛ СХЕМ<span class="cnt">${JOURNAL.length}</span>${chev}</summary><div class="body">
+      <div class="jsearch"><input type="text" id="jq" placeholder="Поиск…" value="${esc(jSearch)}" autocomplete="off"><select id="jsort" style="flex:0 0 118px"><option value="new"${jSort==='new'?' selected':''}>Сначала новые</option><option value="old"${jSort==='old'?' selected':''}>Сначала старые</option><option value="az"${jSort==='az'?' selected':''}>По названию</option></select></div>
+      <div class="jlist" id="jlist"></div>
+      <div id="jbulk"><span class="cnt"></span><button data-act="bulkDel">Удалить</button><button class="ghost" data-act="bulkClr">Снять</button></div>
+      <button class="addb" style="margin-top:9px" data-act="saveJ">＋ Сохранить текущую схему</button>
+  </div></details>`;
+  renderJournal();initSig();
+}
+function refreshMinis(){
+  const manual=S.style.stampAuto?0:clamp(+S.style.stampFont||18,6,44);
+  document.querySelectorAll('[data-mini]').forEach(el=>{const j=S.joints[el.dataset.mini];if(j)el.innerHTML=`<svg viewBox="0 0 44 44">${stampSVG(22,22,20,j,1.6,manual)}</svg>`});
+  document.querySelectorAll('[data-bmini]').forEach(el=>{const e=S.elements[+el.dataset.bmini];if(e)el.innerHTML=bendMini(e)+`<div class="cap">ПОВОРОТ ${clamp(Math.round(+e.angle||0),1,180)}°</div>`});
+}
+function renderJournal(){
+  const box=$('#jlist');if(!box)return;
+  let list=JOURNAL.slice();const q=jSearch.trim().toLowerCase();
+  if(q)list=list.filter(r=>(r.title||'').toLowerCase().includes(q));
+  if(jSort==='new')list.sort((a,b)=>b.at-a.at);if(jSort==='old')list.sort((a,b)=>a.at-b.at);if(jSort==='az')list.sort((a,b)=>(a.title||'').localeCompare(b.title||'','ru'));
+  box.innerHTML=!list.length?`<div class="empty">Ничего не найдено</div>`:list.map(r=>{const d=new Date(r.at),dt=d.toLocaleDateString('ru-RU',{day:'2-digit',month:'2-digit',year:'2-digit'})+' '+d.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});const on=jSel.has(r.id);return `<div class="jitem${on?' sel':''}"><label class="jchk"><input type="checkbox" data-jsel="${r.id}"${on?' checked':''}><i></i></label><div class="meta"><div class="t">${esc(r.title)}</div><div class="s">${esc(dt)} · ${esc(MODES[r.st.mode]?MODES[r.st.mode].title:'—')}</div></div><button data-act="loadJ" data-id="${r.id}">↧</button><button data-act="dupJ" data-id="${r.id}">⧉</button><button class="del" data-act="delJ" data-id="${r.id}">✕</button></div>`}).join('');
+  const bulk=$('#jbulk');if(bulk){bulk.classList.toggle('on',jSel.size>0);const c=bulk.querySelector('.cnt');if(c)c.textContent='Выбрано: '+jSel.size}
+}
+function syncTools(){
+  document.querySelectorAll('#tools [data-path]').forEach(t=>{
+    const v=getPath(S,t.dataset.path);
+    if(t.type==='checkbox')t.checked=!!v;else t.value=v;
+    const o=document.querySelector('#tools [data-out="'+t.dataset.path+'"]');
+    if(o)o.textContent=(t.dataset.path==='style.stampFont'&&S.style.stampAuto)?'авто':v;
+    if(t.dataset.path==='style.stampFont')t.disabled=!!S.style.stampAuto;
+  });
+  const sm=$('#toolsSum');if(sm)sm.textContent='⌀'+S.style.stampR+' · №'+S.style.jointFont+' · '+S.style.lineW+'px';
+}
+const toolsEl=$('#tools'),toolsHead=$('#toolsHead'),toolsBody=$('#toolsBody'),toolsGrab=$('#toolsGrab');
+function toolsFullH(){return toolsBody.firstElementChild.getBoundingClientRect().height}
+function paintTools(){toolsEl.classList.toggle('closed',!UI.toolsOpen);toolsHead.setAttribute('aria-expanded',UI.toolsOpen?'true':'false');const h=$('#toolsHint');if(h)h.textContent=UI.toolsOpen?(window.innerWidth<=1080?'смахните ↑':'клик — свернуть'):(window.innerWidth<=1080?'смахните ↓':'клик — развернуть')}
+function sizeTools(anim){toolsBody.style.transition=anim?'':'none';toolsBody.style.maxHeight=UI.toolsOpen?(toolsFullH()+'px'):'0px';if(!anim)requestAnimationFrame(()=>{toolsBody.style.transition=''})}
+function setTools(open,anim){UI.toolsOpen=open;persistUI();paintTools();sizeTools(anim!==false)}
+function toggleTools(){setTools(!UI.toolsOpen,true)}
+toolsHead.addEventListener('click',e=>{if(e.target.closest('.qa'))return;toggleTools()});
+toolsHead.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleTools()}});
+$('#toolsQA').addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('[data-t]');if(b)runAction(b.dataset.t)});
+let sw=null;
+function swStart(y,h){sw={y0:y,t0:performance.now(),h0:UI.toolsOpen?toolsFullH():0,full:toolsFullH(),active:h,dy:0,handle:h}}
+function swMove(y,e){if(!sw)return;const dy=y-sw.y0;if(!sw.active){if(Math.abs(dy)<9)return;sw.active=true;toolsEl.classList.add('dragging');toolsBody.style.transition='none'}sw.dy=dy;toolsBody.style.maxHeight=clamp(sw.h0+dy,0,sw.full)+'px';if(e&&e.cancelable)e.preventDefault()}
+function swEnd(){if(!sw)return;const a=sw.active,dy=sw.dy,dt=Math.max(1,performance.now()-sw.t0),v=dy/dt;toolsEl.classList.remove('dragging');toolsBody.style.transition='';
+  if(a){let open;if(Math.abs(v)>.45)open=v>0;else if(Math.abs(dy)>34)open=dy>0;else open=UI.toolsOpen;
+    const ch=open!==UI.toolsOpen;UI.toolsOpen=open;persistUI();paintTools();sizeTools(true);
+    if(ch&&navigator.vibrate)try{navigator.vibrate(8)}catch(_){}
+    sw=null;return true}
+  sw=null;sizeTools(true);return false}
+[toolsHead,toolsGrab].forEach(el=>{
+  el.addEventListener('touchstart',e=>{if(e.touches.length===1)swStart(e.touches[0].clientY,true)},{passive:true});
+  el.addEventListener('touchmove',e=>{if(e.touches.length===1)swMove(e.touches[0].clientY,e)},{passive:false});
+  el.addEventListener('touchend',()=>{if(sw&&sw.handle&&sw.active){swEnd();toolsHead.dataset.swiped='1';setTimeout(()=>{delete toolsHead.dataset.swiped},350)}else swEnd()});
+  el.addEventListener('touchcancel',()=>swEnd());
+});
+toolsBody.addEventListener('touchstart',e=>{if(e.touches.length!==1)return;if(e.target.closest('input,select,button,label,.trow,.tool'))return;swStart(e.touches[0].clientY,false)},{passive:true});
+toolsBody.addEventListener('touchmove',e=>{if(e.touches.length===1)swMove(e.touches[0].clientY,e)},{passive:false});
+toolsBody.addEventListener('touchend',()=>swEnd());
+toolsBody.addEventListener('touchcancel',()=>swEnd());
+toolsHead.addEventListener('click',e=>{if(toolsHead.dataset.swiped){e.stopImmediatePropagation();e.preventDefault()}},true);
+let mouseSw=null;
+toolsGrab.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')return;mouseSw={y:e.clientY};toolsGrab.setPointerCapture(e.pointerId);e.preventDefault()});
+toolsGrab.addEventListener('pointermove',e=>{if(!mouseSw)return;if(!sw)swStart(mouseSw.y,true);swMove(e.clientY,null)});
+toolsGrab.addEventListener('pointerup',()=>{if(mouseSw){mouseSw=null;swEnd()}});
+toolsGrab.addEventListener('pointercancel',()=>{mouseSw=null;swEnd()});
+toolsBody.addEventListener('transitionend',e=>{if(e.propertyName==='max-height'&&UI.toolsOpen&&!sw)toolsBody.style.maxHeight=toolsFullH()+'px'});
+let sigCtx=null,sigCanvas=null,drawing=false,last=null,sigDirty=false;
+function initSig(){
+  sigCanvas=$('#sig');if(!sigCanvas)return;sigCtx=sigCanvas.getContext('2d');sizeSig();
+  sigCanvas.onpointerdown=e=>{drawing=true;sigDirty=true;try{sigCanvas.setPointerCapture(e.pointerId)}catch(_){}last=posSig(e);e.preventDefault();const h=sigCanvas.parentElement.querySelector('.sighint');if(h)h.style.display='none'};
+  sigCanvas.onpointermove=e=>{if(!drawing)return;const p=posSig(e),r=sigCanvas.getBoundingClientRect();sigCtx.strokeStyle='#0A2440';sigCtx.lineWidth=2.4*(sigCanvas.width/r.width);sigCtx.lineCap='round';sigCtx.lineJoin='round';sigCtx.beginPath();sigCtx.moveTo(last.x,last.y);sigCtx.lineTo(p.x,p.y);sigCtx.stroke();last=p;e.preventDefault()};
+  const end=()=>{if(!drawing)return;drawing=false;commitSig()};
+  sigCanvas.onpointerup=end;sigCanvas.onpointercancel=end;sigCanvas.onlostpointercapture=end;
+}
+function sizeSig(){if(!sigCanvas)return;const r=sigCanvas.parentElement.getBoundingClientRect();if(r.width<2)return;const dpr=Math.min(window.devicePixelRatio||1,2.5);sigCanvas.width=Math.round(r.width*dpr);sigCanvas.height=Math.round(r.height*dpr);if(S.crew.sign){const img=new Image();img.onload=()=>{if(!sigCtx)return;sigCtx.clearRect(0,0,sigCanvas.width,sigCanvas.height);const sc=Math.min(sigCanvas.width/img.width,sigCanvas.height/img.height),w=img.width*sc,h=img.height*sc;sigCtx.drawImage(img,(sigCanvas.width-w)/2,(sigCanvas.height-h)/2,w,h)};img.src=S.crew.sign}}
+function posSig(e){const r=sigCanvas.getBoundingClientRect();return{x:(e.clientX-r.left)*(sigCanvas.width/r.width),y:(e.clientY-r.top)*(sigCanvas.height/r.height)}}
+function commitSig(){if(!sigCanvas||!sigDirty)return;S.crew.sign=sigCanvas.toDataURL('image/png');sigDirty=false;persist();scheduleRender()}
+function clearSig(){if(sigCtx&&sigCanvas)sigCtx.clearRect(0,0,sigCanvas.width,sigCanvas.height);S.crew.sign='';sigDirty=false;persist();scheduleRender();const h=document.querySelector('.sighint');if(h)h.style.display=''}
+let raf=0,lastDoc=null;
+function scheduleRender(){if(raf)return;raf=requestAnimationFrame(()=>{raf=0;renderDoc()})}
+function renderDoc(){const d=buildDoc(S,false);lastDoc=d;$('#paper').innerHTML=d.svg;applyZoom();$('#fmtPill').textContent=S.style.orient==='portrait'?'A4 · книжная':'A4 · альбом';$('#pagestyle').textContent='@page{size:A4 '+(S.style.orient==='portrait'?'portrait':'landscape')+';margin:8mm}';persist()}
+function applyZoom(){if(!lastDoc)return;$('#paper').style.width=Math.round(lastDoc.w*zoom)+'px';$('#zoomOut').textContent=Math.round(zoom*100)+'%';$('#zoom').value=Math.round(zoom*100)}
+function fitZoom(){const st=$('#stage'),av=st.clientWidth-56;if(!lastDoc||av<50)return;zoom=clamp(av/lastDoc.w,.35,1.8);applyZoom()}
+let _fc=null;
+async function fontCSS(){if(_fc!==null)return _fc;_fc='';try{const c=new AbortController();const t=setTimeout(()=>c.abort(),6000);const r=await fetch('https://fonts.googleapis.com/css2?family=Play:wght@700&display=swap',{signal:c.signal});clearTimeout(t);const css=await r.text();const bl=css.match(/@font-face\s*{[^}]*}/g)||[];let out='';for(const b of bl.slice(0,6)){const m=b.match(/url\((https:\/\/[^)]+\.woff2)\)/);if(!m)continue;try{const fr=await fetch(m[1]);const buf=await fr.arrayBuffer();const by=new Uint8Array(buf);let bin='';for(let i=0;i<by.length;i++)bin+=String.fromCharCode(by[i]);out+=b.replace(m[1],'data:font/woff2;base64,'+btoa(bin)).replace(/font-display:\s*swap;?/,'')}catch(e){}}_fc=out}catch(e){_fc=''}return _fc}
+function dl(b,n){const u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=n;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},600)}
+function fname(ext){const k=activeJointKeys();const j=(k.length&&S.joints[k[0]].label||'схема').replace(/[^\wА-Яа-яЁё-]/g,'_');const d=(S.header.date||'').replace(/[^\d]/g,'');return `Схема_сварных_соединений_${j}${d?'_'+d:''}.${ext}`}
+async function exportSVG(){const d=buildDoc(S,true),fc=await fontCSS();dl(new Blob([fc?d.svg.replace('>','><defs><style>'+fc+'</style></defs>'):d.svg],{type:'image/svg+xml;charset=utf-8'}),fname('svg'));toast('SVG сохранён')}
+async function exportPNG(){toast('Готовлю PNG…');const d=buildDoc(S,true),fc=await fontCSS();const src=fc?d.svg.replace('>','><defs><style>'+fc+'</style></defs>'):d.svg;const url=URL.createObjectURL(new Blob([src],{type:'image/svg+xml;charset=utf-8'}));const img=new Image();img.onload=()=>{const sc=2.2,c=document.createElement('canvas');c.width=Math.round(d.w*sc);c.height=Math.round(d.h*sc);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(b=>{if(b){dl(b,fname('png'));toast('PNG сохранён')}else toast('Ошибка PNG','err')},'image/png')};img.onerror=()=>{URL.revokeObjectURL(url);toast('Ошибка растеризации — используйте SVG','err')};img.src=url}
+function doPrint(){$('#paper').innerHTML=buildDoc(S,true).svg;setTimeout(()=>{window.print();setTimeout(renderDoc,300)},60)}
+function toast(msg,kind,action){const t=document.createElement('div');t.className='toast'+(kind?' '+kind:'');t.innerHTML=`<span class="ic"></span><span style="flex:1">${esc(msg)}</span>`;if(action){const b=document.createElement('button');b.textContent=action.label;b.onclick=()=>{action.fn();t.remove()};t.appendChild(b)}$('#toasts').appendChild(t);setTimeout(()=>{t.style.transition='.3s';t.style.opacity='0';t.style.transform='translateY(10px)';setTimeout(()=>t.remove(),320)},action?7000:2800)}
+function reopen(fn){const open=[...document.querySelectorAll('.sec')].map(d=>d.open);const sc=$('#panel').scrollTop,wl=$('#wlist')?$('#wlist').scrollTop:0,fl=$('#flist')?$('#flist').scrollTop:0;fn();[...document.querySelectorAll('.sec')].forEach((d,i)=>{if(open[i]!==undefined)d.open=open[i]});$('#panel').scrollTop=sc;if($('#wlist'))$('#wlist').scrollTop=wl;if($('#flist'))$('#flist').scrollTop=fl;syncTools()}
+function fullRefresh(){applyTheme();syncArrays();reopen(renderPanel);scheduleRender()}
+function handleInput(t){const p=t.dataset.path;if(!p)return;let v=t.type==='checkbox'?t.checked:t.value;if(t.type==='range')v=parseFloat(v);if(t.dataset.num){const n=parseFloat(String(v).replace(',','.'));v=isNaN(n)?0:n}setPath(S,p,v);const o=document.querySelector('[data-out="'+p+'"]');if(o)o.textContent=(p==='style.stampFont'&&S.style.stampAuto)?'авто':v;if(p==='style.theme')applyTheme();if(p.indexOf('joints.')===0||p==='style.stampR'||p==='style.stampFont'||p.indexOf('elements.')===0)refreshMinis();syncTools();scheduleRender()}
+$('#panel').addEventListener('input',e=>{
+  if(e.target.id==='wq'){wSearch=e.target.value;renderWelderList();return}
+  if(e.target.id==='fq'){fSearch=e.target.value;renderFitterList();return}
+  if(e.target.dataset.root){const[k,i]=e.target.dataset.root.split('.');const j=S.joints[k];if(j){j.roots[+i]=e.target.checked;e.target.closest('.rootchk').classList.toggle('on',e.target.checked);refreshMinis();scheduleRender()}return}
+  handleInput(e.target);
+});
+toolsBody.addEventListener('input',e=>handleInput(e.target));
+function handleChange(t){
+  if(t.id==='jq'){jSearch=t.value;renderJournal();return}
+  if(t.id==='jsort'){jSort=t.value;renderJournal();return}
+  if(t.dataset.jsel){const id=t.dataset.jsel;if(t.checked)jSel.add(id);else jSel.delete(id);renderJournal();return}
+  if(t.dataset.weld){const k=t.dataset.weld;let w=S.tee.welds.slice();if(t.checked){if(!w.includes(k))w.push(k)}else{w=w.filter(x=>x!==k);if(!w.length){w=[k];toast('Должен остаться хотя бы один стык','warn')}}S.tee.welds=TEE_WELDS.map(x=>x.k).filter(x=>w.includes(x));reopen(renderPanel);scheduleRender();return}
+  const p=t.dataset.path;if(!p)return;
+  if(p==='style.theme'){applyTheme();syncTools();scheduleRender();return}
+  if(p.indexOf('crew.fitters.')===0){setPath(S,p,t.value);reopen(renderPanel);scheduleRender();return}
+  if(t.dataset.structural||t.dataset.dir||t.dataset.fdir){setPath(S,p,t.type==='checkbox'?t.checked:t.value);reopen(renderPanel);scheduleRender()}
+}
+$('#panel').addEventListener('change',e=>handleChange(e.target));
+toolsBody.addEventListener('change',e=>handleChange(e.target));
+$('#panel').addEventListener('click',e=>{
+  const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act;
+  if(a==='mode'){S.mode=b.dataset.m;syncArrays();reopen(renderPanel);scheduleRender();toast('Конфигурация: '+MODES[S.mode].title)}
+  if(a==='teedir'){S.tee.dir=b.dataset.d;reopen(renderPanel);scheduleRender();toast('Ответвление: '+{up:'вверх',down:'вниз',left:'влево',right:'вправо'}[S.tee.dir])}
+  if(a==='addjw'){const k=b.dataset.key,j=S.joints[k];if(!j||j.welders.length>=MAX_W)return;const tk=new Set(j.welders.map(c=>(c||'').trim()));const nx=S.welders.map(w=>(w.code||'').trim()).find(c=>c&&!tk.has(c));j.welders.push(nx||'');j.roots.push(false);reopen(renderPanel);scheduleRender();toast('Сварщик добавлен · секторов: '+j.welders.length)}
+  if(a==='deljw'){const k=b.dataset.key,i=+b.dataset.k,j=S.joints[k];if(!j||j.welders.length<=1)return;const c=j.welders[i],r=j.roots[i];j.welders.splice(i,1);j.roots.splice(i,1);reopen(renderPanel);scheduleRender();toast('Сварщик убран','warn',{label:'Вернуть',fn:()=>{j.welders.splice(Math.min(i,j.welders.length),0,c);j.roots.splice(Math.min(i,j.roots.length),0,r);reopen(renderPanel);scheduleRender()}})}
+  if(a==='addw'){S.welders.unshift({name:'',code:'',unit:'',method:'',grade:'',dia:'',thick:'',valid:''});wSearch='';reopen(renderPanel);scheduleRender();const i=document.querySelector('#wlist input');if(i)i.focus()}
+  if(a==='movew'){const i=+b.dataset.i,t=i+ +b.dataset.d;if(t<0||t>=S.welders.length)return;[S.welders[i],S.welders[t]]=[S.welders[t],S.welders[i]];reopen(renderPanel);scheduleRender()}
+  if(a==='delw'){const i=+b.dataset.i,rm=S.welders[i];S.welders.splice(i,1);reopen(renderPanel);scheduleRender();toast('Сварщик удалён','warn',{label:'Вернуть',fn:()=>{S.welders.splice(i,0,rm);reopen(renderPanel);scheduleRender()}})}
+  if(a==='detw')openDet('welders',+b.dataset.i);
+  if(a==='detf')openDet('fitters',+b.dataset.i);
+  if(a==='addfs'){const tk=new Set(S.crew.fitters.map(x=>String(x||'').trim()));const nx=S.fittersDir.map(f=>f.name.trim()).find(n=>n&&!tk.has(n));S.crew.fitters.push(nx||'');reopen(renderPanel);scheduleRender();toast('Монтажник добавлен на схему')}
+  if(a==='delfs'){const i=+b.dataset.k;if(S.crew.fitters.length<=1)return;const v=S.crew.fitters[i];S.crew.fitters.splice(i,1);reopen(renderPanel);scheduleRender();toast('Монтажник убран','warn',{label:'Вернуть',fn:()=>{S.crew.fitters.splice(Math.min(i,S.crew.fitters.length),0,v);reopen(renderPanel);scheduleRender()}})}
+  if(a==='addf'){S.fittersDir.unshift({name:'',unit:''});fSearch='';reopen(renderPanel);scheduleRender();const i=document.querySelector('#flist input');if(i)i.focus()}
+  if(a==='movef'){const i=+b.dataset.i,t=i+ +b.dataset.d;if(t<0||t>=S.fittersDir.length)return;[S.fittersDir[i],S.fittersDir[t]]=[S.fittersDir[t],S.fittersDir[i]];reopen(renderPanel);scheduleRender()}
+  if(a==='delf'){const i=+b.dataset.i,rm=S.fittersDir[i];S.fittersDir.splice(i,1);reopen(renderPanel);scheduleRender();toast('Удалён из справочника','warn',{label:'Вернуть',fn:()=>{S.fittersDir.splice(i,0,rm);reopen(renderPanel);scheduleRender()}})}
+  if(a==='imp')openImport(b.dataset.target);
+  if(a==='exp')exportDir(b.dataset.target,b.dataset.fmt);
+  if(a==='demo')loadDemo(b.dataset.target);
+  if(a==='clear')clearDir(b.dataset.target);
+  if(a==='purge')purgeAll();
+  if(a==='backup')backupAll();
+  if(a==='clrSig')clearSig();
+  if(a==='saveJ')saveJournal();
+  if(a==='loadJ'){const r=JOURNAL.find(x=>x.id===b.dataset.id);if(!r)return;const pv=JSON.parse(JSON.stringify(S));const kW=S.welders,kF=S.fittersDir;S=normalize(JSON.parse(JSON.stringify(r.st)));S.welders=kW;S.fittersDir=kF;fullRefresh();toast('Загружено: '+r.title,'',{label:'Отменить',fn:()=>{S=pv;fullRefresh()}})}
+  if(a==='dupJ'){const r=JOURNAL.find(x=>x.id===b.dataset.id);if(!r)return;JOURNAL.unshift({id:'j'+Date.now(),title:r.title+' (копия)',at:Date.now(),st:JSON.parse(JSON.stringify(r.st))});save(LS_JOURNAL,JOURNAL);reopen(renderPanel);toast('Копия создана')}
+  if(a==='delJ'){const i=JOURNAL.findIndex(x=>x.id===b.dataset.id);if(i<0)return;const r=JOURNAL[i];JOURNAL.splice(i,1);jSel.delete(r.id);save(LS_JOURNAL,JOURNAL);reopen(renderPanel);toast('Удалено: '+r.title,'warn',{label:'Вернуть',fn:()=>{JOURNAL.splice(i,0,r);save(LS_JOURNAL,JOURNAL);reopen(renderPanel)}})}
+  if(a==='bulkDel'){const rm=[];JOURNAL.forEach((r,i)=>{if(jSel.has(r.id))rm.push({i,r})});if(!rm.length)return;JOURNAL=JOURNAL.filter(r=>!jSel.has(r.id));jSel.clear();save(LS_JOURNAL,JOURNAL);reopen(renderPanel);toast('Удалено: '+rm.length,'warn',{label:'Вернуть',fn:()=>{rm.sort((x,y)=>x.i-y.i).forEach(({i,r})=>JOURNAL.splice(Math.min(i,JOURNAL.length),0,r));save(LS_JOURNAL,JOURNAL);reopen(renderPanel)}})}
+  if(a==='bulkClr'){jSel.clear();renderJournal()}
+});
+function runAction(a){if(a==='svg')exportSVG();if(a==='png')exportPNG();if(a==='print')doPrint();if(a==='reset')resetAll();if(a==='rand')randomize()}
+toolsBody.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)runAction(b.dataset.t)});
+let drag=null;
+$('#panel').addEventListener('pointerdown',e=>{
+  const h=e.target.closest('[data-grip]');if(!h||h.disabled)return;
+  const row=h.closest('.wrow');if(!row)return;
+  const rows=[...document.querySelectorAll('#wlist .wrow')];
+  const pos=rows.indexOf(row);if(pos<0)return;
+  const rects=rows.map(r=>r.getBoundingClientRect());
+  drag={pos,i0:+row.dataset.i,target:pos,startY:e.clientY,rows,rects,step:rects[pos].height+7};
+  row.classList.add('dragging');row.style.zIndex=6;
+  try{h.setPointerCapture(e.pointerId)}catch(_){}
+  e.preventDefault();
+});
+window.addEventListener('pointermove',e=>{
+  if(!drag)return;
+  const dy=e.clientY-drag.startY;
+  drag.rows[drag.pos].style.transform=`translateY(${dy}px)`;
+  const c=drag.rects[drag.pos].top+drag.rects[drag.pos].height/2+dy;
+  let t=0;for(let k=0;k<drag.rows.length;k++){if(k===drag.pos)continue;if(c>drag.rects[k].top+drag.rects[k].height/2)t++}
+  drag.target=t;
+  drag.rows.forEach((r,k)=>{if(k===drag.pos)return;let sh=0;if(k<drag.pos&&k>=t)sh=drag.step;if(k>drag.pos&&k<=t)sh=-drag.step;r.style.transform=sh?`translateY(${sh}px)`:''});
+});
+function endDrag(c){if(!drag)return;const{pos,target,rows,i0}=drag;rows.forEach(r=>{r.style.transform='';r.style.zIndex='';r.classList.remove('dragging')});drag=null;if(c&&target!==pos){const[m]=S.welders.splice(i0,1);S.welders.splice(target,0,m);reopen(renderPanel);scheduleRender()}}
+window.addEventListener('pointerup',()=>endDrag(true));
+window.addEventListener('pointercancel',()=>endDrag(false));
+function saveJournal(){const k=activeJointKeys();const j=(k.length&&S.joints[k[0]].label||'').trim();JOURNAL.unshift({id:'j'+Date.now(),title:(j?j+' · ':'')+MODES[S.mode].title.toLowerCase(),at:Date.now(),st:JSON.parse(JSON.stringify(S))});if(JOURNAL.length>60)JOURNAL.length=60;save(LS_JOURNAL,JOURNAL);reopen(renderPanel);toast('Сохранено в журнал')}
+function resetAll(){const pv=JSON.parse(JSON.stringify(S)),th=S.style.theme,wd=S.welders,fd=S.fittersDir;S=defaultState();S.style.theme=th;S.welders=wd;S.fittersDir=fd;wSearch='';fSearch='';fullRefresh();toast('Схема сброшена (справочники сохранены)','warn',{label:'Вернуть',fn:()=>{S=pv;fullRefresh()}})}
+function randomize(){
+  const pv=JSON.parse(JSON.stringify(S)),pick=a=>a[Math.floor(Math.random()*a.length)];
+  const dias=[['530','9,0'],['720','10,0'],['820','11,9'],['1020','14,0'],['1220','16,5'],['1420','18,7']];
+  S.mode=pick(['pair','spool','tee','tee']);S.tee.dir=pick(['up','down','left','right']);
+  const aw=TEE_WELDS.map(w=>w.k),nw=1+Math.floor(Math.random()*3),ch=aw.slice().sort(()=>Math.random()-.5).slice(0,nw);
+  S.tee.welds=aw.filter(w=>ch.includes(w));syncArrays();
+  S.elements.forEach((e,i)=>{const d=pick(dias);e.dia=d[0];e.thick=d[1];e.num=String(2000+Math.floor(Math.random()*900));e.len=String(1200+Math.floor(Math.random()*10)*300);if(S.mode==='pair'){e.kind=i===0?pick(['pipe','bend']):pick(['pipe','bend','cap']);e.angle=pick([30,45,60,90]);e.dir=pick(['up','down']);if(e.kind==='cap')e.len='300'}});
+  const pool=S.welders.map(w=>(w.code||'').trim()).filter(Boolean);
+  Object.keys(S.joints).forEach(k=>{const j=S.joints[k];j.label=String(1+Math.floor(Math.random()*60))+(Math.random()<.7?pick(['КП','Л','С']):'');
+    if(pool.length){const n=1+Math.floor(Math.random()*4),sh=pool.slice().sort(()=>Math.random()-.5);j.welders=Array.from({length:n},(_,i)=>sh[i%sh.length]||'');j.roots=j.welders.map(()=>false);if(Math.random()<.6)j.roots[Math.floor(Math.random()*n)]=true}});
+  const fp=S.fittersDir.map(f=>f.name.trim()).filter(Boolean).sort(()=>Math.random()-.5);
+  if(fp.length)S.crew.fitters=fp.slice(0,1+Math.floor(Math.random()*3));
+  S.neighbors.left={on:Math.random()<.6,label:String(1+Math.floor(Math.random()*40))+'КП'};
+  S.neighbors.right={on:Math.random()<.6,label:String(41+Math.floor(Math.random()*40))+'КП'};
+  S.neighbors.branch={on:S.mode==='tee'&&Math.random()<.6,label:String(81+Math.floor(Math.random()*15))+'КП'};
+  fullRefresh();toast('Случайная схема собрана','warn',{label:'Вернуть',fn:()=>{S=pv;fullRefresh()}});
+}
+$('#btnTheme').addEventListener('click',()=>{S.style.theme=S.style.theme==='night'?'day':'night';applyTheme();syncTools();scheduleRender();toast(S.style.theme==='night'?'Ночная тема':'Дневная тема')});
+$('#zoom').addEventListener('input',e=>{zoom=clamp(parseFloat(e.target.value)/100,.35,1.8);applyZoom()});
+$('#btnFit').addEventListener('click',fitZoom);
+$('#btnPrint').addEventListener('click',doPrint);
+$('#btnSave').addEventListener('click',saveJournal);
+document.addEventListener('keydown',e=>{
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){e.preventDefault();saveJournal();return}
+  if(e.key==='Escape'){['phoneScrim','impScrim','detScrim'].forEach(closeSheet);return}
+  const tag=(document.activeElement&&document.activeElement.tagName)||'';
+  if(!/INPUT|SELECT|TEXTAREA/.test(tag)&&(e.key==='t'||e.key==='T'||e.key==='е'||e.key==='Е'))toggleTools();
+});
+document.querySelectorAll('.tabs button').forEach(b=>{b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#wrap').dataset.view=b.dataset.v;if(b.dataset.v==='doc'){setTimeout(()=>{fitZoom();sizeTools(false)},40)}else setTimeout(sizeSig,40)}});
+let rt=0;
+window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{sizeSig();paintTools();if(!sw)sizeTools(false);if(window.innerWidth<=1080&&$('#wrap').dataset.view==='doc')fitZoom()},160)});
+window.addEventListener('beforeprint',()=>{$('#paper').innerHTML=buildDoc(S,true).svg});
+window.addEventListener('afterprint',renderDoc);
+function openSheet(id){$('#'+id).classList.add('on')}
+function closeSheet(id){const e=$('#'+id);if(e)e.classList.remove('on')}
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>closeSheet(b.dataset.close)));
+['phoneScrim','impScrim','detScrim'].forEach(id=>{const e=$('#'+id);if(e)e.addEventListener('click',ev=>{if(ev.target.id===id)closeSheet(id)})});
+function loadDemo(target){
+  if(target==='welders'){
+    const prev=S.welders.slice();
+    const codes=['A1B2','C3D4','E5F6','G7H8','J9K0','L1M2'];
+    S.welders=S.welders.concat(codes.map((c,i)=>({name:'Сварщик '+(i+1),code:c,unit:'Демо-участок',method:'РД',grade:'6',dia:'от 28,5 и выше',thick:'от 3 и выше',valid:'31.12.2027',demo:true})));
+    reopen(renderPanel);scheduleRender();
+    toast('Демо-набор: 6 записей без реальных ФИО','',{label:'Убрать',fn:()=>{S.welders=prev;reopen(renderPanel);scheduleRender()}});
+  }else{
+    const prev=S.fittersDir.slice();
+    S.fittersDir=S.fittersDir.concat([1,2,3,4].map(i=>({name:'Монтажник '+i,unit:'Демо-участок',demo:true})));
+    reopen(renderPanel);scheduleRender();
+    toast('Демо-набор монтажников: 4 записи','',{label:'Убрать',fn:()=>{S.fittersDir=prev;reopen(renderPanel);scheduleRender()}});
+  }
+}
+function clearDir(target){
+  const prev=target==='welders'?S.welders.slice():S.fittersDir.slice();
+  if(!prev.length){toast('Справочник уже пуст','warn');return}
+  if(target==='welders'){S.welders=[];Object.keys(S.joints).forEach(k=>{S.joints[k].welders=S.joints[k].welders.map(()=>'');S.joints[k].roots=S.joints[k].roots.map(()=>false)})}
+  else{S.fittersDir=[];S.crew.fitters=['']}
+  reopen(renderPanel);scheduleRender();
+  toast('Справочник очищен · '+prev.length+' записей','warn',{label:'Вернуть',fn:()=>{if(target==='welders')S.welders=prev;else S.fittersDir=prev;reopen(renderPanel);scheduleRender()}});
+}
+function csvCell(v){const s=String(v==null?'':v);return /[";\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}
+function exportDir(target,fmt){
+  const arr=target==='welders'?S.welders:S.fittersDir;
+  if(!arr.length){toast('Нечего экспортировать','warn');return}
+  const base=target==='welders'?'Сварщики':'Монтажники';
+  if(fmt==='json'){dl(new Blob([JSON.stringify({kind:target,exported:new Date().toISOString(),source:S.source,items:arr},null,2)],{type:'application/json;charset=utf-8'}),base+'.json');toast('JSON сохранён');return}
+  const cols=target==='welders'?['code','name','unit','method','grade','dia','thick','valid']:['name','unit'];
+  const head=target==='welders'?['Клеймо','Фамилия И.О.','Участок','Способ','Разряд','Диаметры','Толщины','Срок']:['Фамилия И.О.','Участок'];
+  const rows=[head.join(';')].concat(arr.map(o=>cols.map(c=>csvCell(o[c])).join(';')));
+  dl(new Blob(['\uFEFF'+rows.join('\r\n')],{type:'text/csv;charset=utf-8'}),base+'.csv');toast('CSV сохранён');
+}
+function backupAll(){dl(new Blob([JSON.stringify({app:'weld-scheme',v:21,at:new Date().toISOString(),state:S,journal:JOURNAL},null,2)],{type:'application/json;charset=utf-8'}),'Резервная_копия_схем.json');toast('Резервная копия сохранена')}
+function purgeAll(){
+  const snap={s:JSON.parse(JSON.stringify(S)),j:JOURNAL.slice()};
+  S=defaultState();S.style.theme=snap.s.style.theme;JOURNAL=[];save(LS_JOURNAL,JOURNAL);
+  wSearch='';fSearch='';jSel.clear();purgeOld();fullRefresh();
+  toast('Все локальные данные стёрты','warn',{label:'Вернуть',fn:()=>{S=snap.s;JOURNAL=snap.j;save(LS_JOURNAL,JOURNAL);fullRefresh()}});
+}
+let det={kind:null,i:-1};
+function openDet(kind,i){
+  det={kind,i};
+  const isW=kind==='welders';const o=isW?S.welders[i]:S.fittersDir[i];
+  if(!o)return;
+  $('#detTitle').textContent=isW?'Карточка сварщика':'Карточка монтажника';
+  $('#detSub').textContent=(o.name||'без имени')+(o.code?' · клеймо '+o.code:'');
+  const f=(l,k,ph)=>`<label class="f"><span>${l}</span><input type="text" data-det="${k}" value="${esc(o[k]||'')}" placeholder="${esc(ph||'')}" autocomplete="off"></label>`;
+  $('#detBody').innerHTML=`
+    <div class="pbox">
+      <h4><span class="b">✎</span>ОСНОВНОЕ</h4>
+      <div class="g2">${f('Фамилия И.О.','name','Иванов И.И.')}${isW?f('Клеймо','code','A1B2'):''}</div>
+      ${f('Участок / отделение','unit','Надымский участок')}
+      ${isW?`<div class="g3">${f('Способ сварки','method','РД')}${f('Разряд','grade','6')}${f('Срок аттестации','valid','31.12.2027')}</div>
+      <div class="g2">${f('Диапазон диаметров','dia','от 28,5 и выше')}${f('Диапазон толщин','thick','от 3 и выше')}</div>`:''}
+      <div class="hint" style="margin:2px 0 0">Запись хранится только в этом браузере. Источник: ${esc(S.source||'не указан')}</div>
+    </div>
+    <div class="pacts">
+      <button class="tbtn hot big" id="detSave">✓ Сохранить</button>
+      <button class="tbtn big" id="detDel">🗑 Удалить запись</button>
+    </div>
+    ${isW?`<div class="pbox"><h4><span class="b">⌖</span>ГДЕ ИСПОЛЬЗУЕТСЯ</h4><div class="tres">${
+      (()=>{const c=(o.code||'').trim();const hits=[];Object.keys(S.joints).forEach(k=>{S.joints[k].welders.forEach((w,ix)=>{if(c&&(w||'').trim()===c)hits.push(`<div class="tline ok"><span class="d"></span><span>${esc(k)} · сектор ${ix+1}${S.joints[k].roots[ix]?' · подвар':''}</span><span class="r">${esc(S.joints[k].label||'—')}</span></div>`)})});
+        return hits.length?hits.join(''):'<div class="empty">Клеймо пока не назначено ни на один стык</div>'})()
+    }</div></div>`:''}`;
+  $('#detSave').onclick=()=>{
+    $('#detBody').querySelectorAll('[data-det]').forEach(inp=>{o[inp.dataset.det]=inp.value});
+    persist();closeSheet('detScrim');reopen(renderPanel);scheduleRender();toast('Карточка сохранена');
+  };
+  $('#detDel').onclick=()=>{
+    const arr=isW?S.welders:S.fittersDir;arr.splice(i,1);
+    persist();closeSheet('detScrim');reopen(renderPanel);scheduleRender();
+    toast('Запись удалена','warn');
+  };
+  openSheet('detScrim');
+}
+/* ── inflate / zip / xlsx ── */
+function inflateRaw(src){
+  let bp=0,bb=0,bc=0,op=0,out=new Uint8Array(1<<16);
+  const grow=n=>{if(op+n<=out.length)return;let s=out.length;while(s<op+n)s*=2;const t=new Uint8Array(s);t.set(out.subarray(0,op));out=t};
+  const bits=n=>{while(bc<n){if(bp>=src.length)throw new Error('поток оборван');bb|=src[bp++]<<bc;bc+=8}const v=bb&((1<<n)-1);bb>>>=n;bc-=n;return v};
+  function huff(len){
+    const max=len.reduce((a,b)=>Math.max(a,b),0);
+    const cnt=new Array(max+1).fill(0);
+    for(let i=0;i<len.length;i++)if(len[i])cnt[len[i]]++;
+    const syms=[];for(let l=1;l<=max;l++)for(let s=0;s<len.length;s++)if(len[s]===l)syms.push(s);
+    return{max,cnt,syms};
+  }
+  function dec(h){
+    let code=0,first=0,index=0;
+    for(let l=1;l<=h.max;l++){code|=bits(1);const c=h.cnt[l];
+      if(code-first<c)return h.syms[index+(code-first)];
+      index+=c;first=(first+c)<<1;code<<=1}
+    throw new Error('битый код Хаффмана');
+  }
+  const LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258];
+  const LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0];
+  const DB=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577];
+  const DE=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];
+  const fixL=(()=>{const a=new Array(288);for(let i=0;i<144;i++)a[i]=8;for(let i=144;i<256;i++)a[i]=9;for(let i=256;i<280;i++)a[i]=7;for(let i=280;i<288;i++)a[i]=8;return huff(a)})();
+  const fixD=huff(new Array(30).fill(5));
+  function block(lh,dh){
+    for(;;){
+      const s=dec(lh);
+      if(s<256){grow(1);out[op++]=s}
+      else if(s===256)return;
+      else{
+        const i=s-257;if(i>=LB.length)throw new Error('битый код длины');
+        const len=LB[i]+bits(LE[i]);const ds=dec(dh);if(ds>=DB.length)throw new Error('битый код дистанции');
+        const dist=DB[ds]+bits(DE[ds]);if(dist>op)throw new Error('битая дистанция');
+        grow(len);for(let k=0;k<len;k++){out[op]=out[op-dist];op++}
+      }
+    }
+  }
+  let fin=0;
+  do{
+    fin=bits(1);const type=bits(2);
+    if(type===0){bits(bc&7);const len=bits(16);bits(16);grow(len);for(let i=0;i<len;i++)out[op++]=bits(8)}
+    else if(type===1)block(fixL,fixD);
+    else if(type===2){
+      const hl=bits(5)+257,hd=bits(5)+1,hc=bits(4)+4;
+      const ord=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];
+      const cl=new Array(19).fill(0);
+      for(let i=0;i<hc;i++)cl[ord[i]]=bits(3);
+      const ch=huff(cl);const lens=new Array(hl+hd).fill(0);
+      let i=0;
+      while(i<hl+hd){
+        const s=dec(ch);
+        if(s<16)lens[i++]=s;
+        else if(s===16){if(!i)throw new Error('битый повтор');const p=lens[i-1];let n=bits(2)+3;while(n--&&i<hl+hd)lens[i++]=p}
+        else if(s===17){let n=bits(3)+3;while(n--&&i<hl+hd)lens[i++]=0}
+        else{let n=bits(7)+11;while(n--&&i<hl+hd)lens[i++]=0}
+      }
+      block(huff(lens.slice(0,hl)),huff(lens.slice(hl)));
+    }
+    else throw new Error('неизвестный тип блока');
+  }while(!fin);
+  return out.subarray(0,op);
+}
+async function inflateMaybe(data){
+  if(typeof DecompressionStream==='function'){
+    try{const ds=new DecompressionStream('deflate-raw');const st=new Blob([data]).stream().pipeThrough(ds);
+      const buf=await new Response(st).arrayBuffer();return new Uint8Array(buf)}catch(e){}
+  }
+  return inflateRaw(data);
+}
+async function unzip(buf){
+  const u=new Uint8Array(buf),dv=new DataView(buf);
+  let eo=-1;const lim=Math.max(0,u.length-66000);
+  for(let i=u.length-22;i>=lim;i--){if(dv.getUint32(i,true)===0x06054b50){eo=i;break}}
+  if(eo<0)throw new Error('Это не ZIP/XLSX файл');
+  const n=dv.getUint16(eo+10,true);let p=dv.getUint32(eo+16,true);
+  const files={};const dec=new TextDecoder('utf-8');
+  for(let k=0;k<n;k++){
+    if(dv.getUint32(p,true)!==0x02014b50)break;
+    const method=dv.getUint16(p+10,true),csize=dv.getUint32(p+20,true);
+    const nl=dv.getUint16(p+28,true),el=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true);
+    const lo=dv.getUint32(p+42,true);
+    const name=dec.decode(u.subarray(p+46,p+46+nl));
+    const lnl=dv.getUint16(lo+26,true),lel=dv.getUint16(lo+28,true);
+    const start=lo+30+lnl+lel;
+    files[name]={method,raw:u.subarray(start,start+csize)};
+    p+=46+nl+el+cl;
+  }
+  const read=async name=>{
+    const f=files[name];if(!f)return null;
+    if(f.method===0)return dec.decode(f.raw);
+    if(f.method===8)return dec.decode(await inflateMaybe(f.raw));
+    throw new Error('Сжатие '+f.method+' не поддерживается');
+  };
+  return{names:Object.keys(files),read};
+}
+function colIdx(ref){const m=/^([A-Z]+)/.exec(String(ref||''));if(!m)return 0;let n=0;for(const ch of m[1])n=n*26+(ch.charCodeAt(0)-64);return n-1}
+function xml(s){return new DOMParser().parseFromString(s,'application/xml')}
+function attrId(el){for(const a of el.attributes||[]){if(a.name==='r:id'||a.name.endsWith(':id')||a.name==='id')return a.value}return ''}
+async function parseXlsx(buf){
+  const z=await unzip(buf);
+  const wbName=z.names.find(n=>n==='xl/workbook.xml')||z.names.find(n=>/workbook\.xml$/.test(n));
+  if(!wbName)throw new Error('В файле нет книги Excel');
+  const wb=xml(await z.read(wbName));
+  const relName=z.names.find(n=>/xl\/_rels\/workbook\.xml\.rels$/.test(n));
+  const rels={};
+  if(relName){const rx=xml(await z.read(relName));[...rx.getElementsByTagName('Relationship')].forEach(r=>{rels[r.getAttribute('Id')]=r.getAttribute('Target')})}
+  const ssName=z.names.find(n=>/sharedStrings\.xml$/.test(n));
+  const shared=[];
+  if(ssName){const sx=xml(await z.read(ssName));[...sx.getElementsByTagName('si')].forEach(si=>{shared.push([...si.getElementsByTagName('t')].map(t=>t.textContent).join(''))})}
+  const sheets=[];
+  for(const sh of [...wb.getElementsByTagName('sheet')]){
+    const rid=attrId(sh);let tgt=(rels[rid]||'').replace(/^\/?xl\//,'').replace(/^\//,'');
+    let path='xl/'+tgt;
+    if(!z.names.includes(path))path=z.names.find(n=>n.endsWith('/'+tgt.split('/').pop()))||'';
+    if(!path)continue;
+    const sx=xml(await z.read(path));
+    const rows=[];
+    [...sx.getElementsByTagName('row')].forEach(r=>{
+      const ri=(parseInt(r.getAttribute('r'),10)||rows.length+1)-1;
+      const cells=[];
+      [...r.getElementsByTagName('c')].forEach(c=>{
+        const ci=colIdx(c.getAttribute('r'));const t=c.getAttribute('t');let v='';
+        if(t==='inlineStr'){const is=c.getElementsByTagName('is')[0];v=is?[...is.getElementsByTagName('t')].map(x=>x.textContent).join(''):''}
+        else{const ve=c.getElementsByTagName('v')[0];const raw=ve?ve.textContent:'';v=(t==='s')?(shared[parseInt(raw,10)]||''):raw}
+        cells[ci]=String(v==null?'':v).replace(/\s+/g,' ').trim();
+      });
+      for(let i=0;i<cells.length;i++)if(cells[i]===undefined)cells[i]='';
+      rows[ri]=cells;
+    });
+    for(let i=0;i<rows.length;i++)if(!rows[i])rows[i]=[];
+    sheets.push({name:sh.getAttribute('name')||('Лист'+(sheets.length+1)),rows});
+  }
+  if(!sheets.length)throw new Error('Не найдено ни одного листа');
+  return sheets;
+}
+function parseCsv(text){
+  const t=text.replace(/^\uFEFF/,'');
+  const first=t.split(/\r?\n/)[0]||'';
+  let d=';',best=-1;[';',',','\t'].forEach(c=>{const n=first.split(c).length;if(n>best){best=n;d=c}});
+  const rows=[];let row=[],cur='',q=false;
+  for(let i=0;i<t.length;i++){
+    const ch=t[i];
+    if(q){if(ch==='"'){if(t[i+1]==='"'){cur+='"';i++}else q=false}else cur+=ch}
+    else{
+      if(ch==='"')q=true;
+      else if(ch===d){row.push(cur.trim());cur=''}
+      else if(ch==='\n'){row.push(cur.trim());rows.push(row);row=[];cur=''}
+      else if(ch!=='\r')cur+=ch;
+    }
+  }
+  row.push(cur.trim());if(row.some(x=>x!==''))rows.push(row);
+  return[{name:'CSV',rows}];
+}
+const IMP={target:'welders',sheets:[],si:0,header:0,map:{},opts:{short:true,dedupe:true,merge:true,mode:'append'},fileName:'',direct:null};
+const MAPF_W=[['name','Фамилия И.О.','*'],['code','Клеймо','*'],['unit','Участок',''],['method','Способ сварки',''],['grade','Разряд',''],['dia','Диаметры',''],['thick','Толщины',''],['valid','Срок аттестации','']];
+const MAPF_F=[['name','Фамилия И.О.','*'],['unit','Участок','']];
+function mapFields(){return IMP.target==='welders'?MAPF_W:MAPF_F}
+function guessHeader(rows){
+  let bi=0,bs=-1;
+  for(let i=0;i<Math.min(rows.length,16);i++){
+    const line=(rows[i]||[]).join(' ').toLowerCase();let s=0;
+    if(/ф\.?\s?и\.?\s?о|фио|фамилия/.test(line))s+=3;
+    if(/клейм/.test(line))s+=3;
+    if(/участок|филиал|отделение/.test(line))s+=1;
+    if(/способ/.test(line))s+=1;
+    if(s>bs){bs=s;bi=i}
+  }
+  return bs>0?bi:0;
+}
+function guessMap(rows,hi){
+  const h=(rows[hi]||[]).map(x=>String(x||'').toLowerCase());
+  const find=re=>{for(let i=0;i<h.length;i++)if(re.test(h[i]))return i;return -1};
+  const m={name:find(/ф\.?\s?и\.?\s?о|фио|фамилия/)};
+  if(IMP.target==='welders'){
+    m.code=find(/номер\s*клейм|клейм/);m.unit=find(/филиал|участок|отделение/);
+    m.method=find(/способ/);m.grade=find(/разряд/);m.dia=find(/диаметр/);m.thick=find(/толщин/);m.valid=find(/срок/);
+  }else m.unit=find(/участок|филиал|отделение/);
+  return m;
+}
+function openImport(target){
+  IMP.target=target;IMP.sheets=[];IMP.si=0;IMP.header=0;IMP.map={};IMP.fileName='';IMP.direct=null;
+  IMP.opts={short:true,dedupe:true,merge:true,mode:'append'};
+  $('#impTitle').textContent=target==='welders'?'📥 Импорт сварщиков':'📥 Импорт монтажников';
+  renderImpStep1();openSheet('impScrim');
+}
+function renderImpStep1(){
+  $('#impBody').innerHTML=`
+    <div class="drop" id="dropZone">
+      <div class="ic">📊</div>
+      <h6>Перетащите файл или нажмите для выбора</h6>
+      <p>Поддерживаются <b>.xlsx</b>, <b>.csv</b>, <b>.json</b><br>Файл читается целиком в браузере и никуда не загружается</p>
+      <input type="file" id="impFile" accept=".xlsx,.csv,.json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,text/csv,application/json" style="display:none">
+    </div>
+    <div class="pbox">
+      <h4><span class="b">i</span>КАК ЧИТАЕТСЯ ВАШ РЕЕСТР</h4>
+      <ol>
+        <li>Шапка может быть в несколько строк — нужная определится автоматически, её можно поправить.</li>
+        <li>Один человек в нескольких строках (РД, МПС, РАД) объединяется в одну запись, способы складываются.</li>
+        <li>ФИО можно сразу сократить до <b>Фамилия И.О.</b></li>
+        <li>Повторы по клейму отсекаются, уже имеющиеся записи сохраняются.</li>
+      </ol>
+    </div>
+    <div id="impErr"></div>`;
+  const dz=$('#dropZone'),fi=$('#impFile');
+  dz.onclick=()=>fi.click();
+  dz.ondragover=e=>{e.preventDefault();dz.classList.add('hot')};
+  dz.ondragleave=()=>dz.classList.remove('hot');
+  dz.ondrop=e=>{e.preventDefault();dz.classList.remove('hot');if(e.dataTransfer.files[0])handleFile(e.dataTransfer.files[0])};
+  fi.onchange=()=>{if(fi.files[0])handleFile(fi.files[0])};
+}
+function impErr(msg){const e=$('#impErr');if(e)e.innerHTML=`<div class="pbox" style="border-color:var(--mini-b);background:var(--mini-bg)"><h4 style="color:var(--mini-t)"><span class="b" style="background:var(--dang)">!</span>НЕ УДАЛОСЬ ПРОЧИТАТЬ</h4><div style="font-size:12.5px;color:var(--txt);line-height:1.6">${esc(msg)}</div></div>`}
+async function handleFile(file){
+  IMP.fileName=file.name;
+  const ext=(file.name.split('.').pop()||'').toLowerCase();
+  try{
+    if(ext==='xls'){impErr('Старый формат .xls не поддерживается. Пересохраните файл как .xlsx или CSV.');return}
+    if(ext==='json'){
+      const j=JSON.parse(await file.text());
+      const items=Array.isArray(j)?j:(j.items||j.welders||j.fitters||null);
+      if(!Array.isArray(items))throw new Error('В JSON нет массива items');
+      IMP.direct=items.map(o=>typeof o==='string'?{name:o}:o);
+      renderImpDirect();return;
+    }
+    IMP.sheets=ext==='csv'?parseCsv(await file.text()):await parseXlsx(await file.arrayBuffer());
+    IMP.si=0;IMP.header=guessHeader(IMP.sheets[0].rows);IMP.map=guessMap(IMP.sheets[0].rows,IMP.header);
+    renderImpStep2();
+  }catch(err){impErr(String(err.message||err))}
+}
+function normalizeRec(o){
+  const r={name:String(o.name||''),code:String(o.code||''),unit:String(o.unit||''),method:String(o.method||''),grade:String(o.grade||''),dia:String(o.dia||''),thick:String(o.thick||''),valid:String(o.valid||'')};
+  if(IMP.opts.short)r.name=shortName(r.name);
+  return r;
+}
+function renderImpDirect(){
+  const n=IMP.direct.length;
+  $('#impBody').innerHTML=`
+    <div class="pbox"><h4><span class="b">✓</span>ФАЙЛ ${esc(IMP.fileName)}</h4>
+      <div class="statgrid"><div class="stat"><b>${n}</b><span>Записей в JSON</span></div></div></div>
+    <div class="pbox"><h4><span class="b">⚙</span>РЕЖИМ</h4>
+      <label class="tg"><span>Заменить справочник целиком</span><input type="checkbox" id="oMode"><i></i></label>
+      <label class="tg"><span>Сокращать ФИО до Фамилия И.О.</span><input type="checkbox" id="oShort" checked><i></i></label></div>
+    <div class="pacts"><button class="tbtn imp big" id="impGo">✓ Импортировать ${n}</button><button class="tbtn big" id="impBack">← Другой файл</button></div>`;
+  $('#impBack').onclick=renderImpStep1;
+  $('#impGo').onclick=()=>{IMP.opts.mode=$('#oMode').checked?'replace':'append';IMP.opts.short=$('#oShort').checked;commitImport(IMP.direct.map(normalizeRec))};
+}
+function currentRows(){return IMP.sheets[IMP.si]?IMP.sheets[IMP.si].rows:[]}
+function buildRecords(){
+  const rows=currentRows(),m=IMP.map,out=[];
+  for(let i=IMP.header+1;i<rows.length;i++){
+    const r=rows[i]||[];
+    const get=k=>{const ci=m[k];return ci>=0?String(r[ci]||'').trim():''};
+    const rec={name:get('name'),code:get('code'),unit:get('unit'),method:get('method'),grade:get('grade'),dia:get('dia'),thick:get('thick'),valid:get('valid')};
+    if(!rec.name&&!rec.code)continue;
+    if(/^№|^ф\.?и\.?о|^фио$/i.test(rec.name))continue;
+    if(IMP.opts.short)rec.name=shortName(rec.name);
+    out.push(rec);
+  }
+  return out;
+}
+function collapse(recs){
+  if(!IMP.opts.dedupe)return recs;
+  const map=new Map();
+  recs.forEach(r=>{
+    const key=(IMP.target==='welders'?(r.code||r.name):r.name).toUpperCase().replace(/\s+/g,'');
+    if(!key)return;
+    if(!map.has(key))map.set(key,Object.assign({},r));
+    else if(IMP.opts.merge){
+      const t=map.get(key);
+      ['method','grade','dia','thick','valid','unit'].forEach(k=>{
+        if(r[k]&&!t[k])t[k]=r[k];
+        else if(r[k]&&t[k]&&k==='method'&&!t[k].split(/[,\s]+/).includes(r[k]))t[k]=t[k]+', '+r[k];
+      });
+      if(!t.name&&r.name)t.name=r.name;
+      if(!t.code&&r.code)t.code=r.code;
+    }
+  });
+  return[...map.values()];
+}
+function renderImpStep2(){
+  const rows=currentRows();
+  const cols=Math.max(6,...rows.slice(0,40).map(r=>r.length));
+  const recs=collapse(buildRecords());
+  const fields=mapFields();
+  const colOpts=sl=>`<option value="-1">— нет —</option>`+Array.from({length:cols},(_,i)=>{
+    const L=String.fromCharCode(65+(i%26));const letter=i<26?L:String.fromCharCode(64+Math.floor(i/26))+L;
+    const sample=(rows[IMP.header]||[])[i]||(rows[IMP.header+1]||[])[i]||'';
+    return `<option value="${i}"${sl===i?' selected':''}>${letter} · ${esc(String(sample).slice(0,26))}</option>`}).join('');
+  const preview=recs.slice(0,8);
+  const pf=fields.filter(f=>['name','code','unit','method'].includes(f[0]));
+  $('#impBody').innerHTML=`
+    <div class="pbox"><h4><span class="b">1</span>ЛИСТ И ШАПКА · ${esc(IMP.fileName)}</h4>
+      <div class="g2">
+        <label class="f"><span>Лист книги</span><select id="iSheet">${IMP.sheets.map((s,i)=>`<option value="${i}"${i===IMP.si?' selected':''}>${esc(s.name)} · ${s.rows.length} стр.</option>`).join('')}</select></label>
+        <label class="f"><span>Строка заголовков</span><select id="iHead">${Array.from({length:Math.min(20,Math.max(1,rows.length))},(_,i)=>`<option value="${i}"${i===IMP.header?' selected':''}>${i+1} · ${esc((rows[i]||[]).join(' | ').slice(0,30))}</option>`).join('')}</select></label>
+      </div></div>
+    <div class="pbox"><h4><span class="b">2</span>СООТВЕТСТВИЕ КОЛОНОК</h4>
+      <div class="g2">${fields.map(f=>`<label class="f"><span>${f[1]}${f[2]?' '+f[2]:''}</span><select data-map="${f[0]}">${colOpts(IMP.map[f[0]])}</select></label>`).join('')}</div>
+      <div class="hint" style="margin:0">Звёздочкой отмечены обязательные поля.</div></div>
+    <div class="pbox"><h4><span class="b">3</span>ПРАВИЛА</h4>
+      <label class="tg"><span>Сокращать ФИО до Фамилия И.О.</span><input type="checkbox" id="oShort"${IMP.opts.short?' checked':''}><i></i></label>
+      <label class="tg"><span>Убирать повторы по ${IMP.target==='welders'?'клейму':'ФИО'}</span><input type="checkbox" id="oDedupe"${IMP.opts.dedupe?' checked':''}><i></i></label>
+      <label class="tg"><span>Объединять способы сварки одного человека</span><input type="checkbox" id="oMerge"${IMP.opts.merge?' checked':''}><i></i></label>
+      <label class="tg"><span>Заменить справочник целиком</span><input type="checkbox" id="oMode"${IMP.opts.mode==='replace'?' checked':''}><i></i></label></div>
+    <div class="pbox"><h4><span class="b">4</span>ПРЕДПРОСМОТР</h4>
+      <div class="statgrid" style="margin-bottom:10px">
+        <div class="stat"><b>${rows.length}</b><span>Строк в листе</span></div>
+        <div class="stat"><b>${buildRecords().length}</b><span>Распознано</span></div>
+        <div class="stat"><b>${recs.length}</b><span>К импорту</span></div>
+        <div class="stat"><b>${IMP.target==='welders'?S.welders.length:S.fittersDir.length}</b><span>Уже в базе</span></div>
+      </div>
+      ${recs.length?`<div class="tblwrap"><table class="tbl"><thead><tr>${pf.map(f=>`<th>${f[1]}</th>`).join('')}</tr></thead><tbody>${preview.map(r=>`<tr>${pf.map(f=>`<td>${esc(r[f[0]]||'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'<div class="empty">Записи не распознаны — проверьте строку заголовков и колонки.</div>'}</div>
+    <div class="pacts"><button class="tbtn imp big" id="impGo"${recs.length?'':' disabled'}>✓ Импортировать ${recs.length}</button><button class="tbtn big" id="impBack">← Другой файл</button></div>`;
+  $('#iSheet').onchange=e=>{IMP.si=+e.target.value;IMP.header=guessHeader(currentRows());IMP.map=guessMap(currentRows(),IMP.header);renderImpStep2()};
+  $('#iHead').onchange=e=>{IMP.header=+e.target.value;IMP.map=guessMap(currentRows(),IMP.header);renderImpStep2()};
+  $('#impBody').querySelectorAll('[data-map]').forEach(s=>s.onchange=()=>{IMP.map[s.dataset.map]=+s.value;renderImpStep2()});
+  ['oShort','oDedupe','oMerge','oMode'].forEach(id=>{const el=$('#'+id);if(el)el.onchange=()=>{
+    IMP.opts.short=$('#oShort').checked;IMP.opts.dedupe=$('#oDedupe').checked;IMP.opts.merge=$('#oMerge').checked;IMP.opts.mode=$('#oMode').checked?'replace':'append';renderImpStep2()}});
+  $('#impBack').onclick=renderImpStep1;
+  const go=$('#impGo');if(go)go.onclick=()=>commitImport(collapse(buildRecords()));
+}
+function commitImport(recs){
+  const isW=IMP.target==='welders';
+  const arr=isW?S.welders:S.fittersDir;
+  const prev=arr.slice();
+  const clean=recs.filter(r=>isW?(r.name||r.code):r.name);
+  if(!clean.length){toast('Нечего импортировать','warn');return}
+  let added=0,skipped=0;
+  if(IMP.opts.mode==='replace'){
+    if(isW)S.welders=clean.map(r=>({name:r.name,code:r.code,unit:r.unit,method:r.method,grade:r.grade,dia:r.dia,thick:r.thick,valid:r.valid}));
+    else S.fittersDir=clean.map(r=>({name:r.name,unit:r.unit}));
+    added=clean.length;
+  }else{
+    const key=r=>(isW?(r.code||r.name):r.name).toUpperCase().replace(/\s+/g,'');
+    const have=new Set(arr.map(key));
+    clean.forEach(r=>{
+      const k=key(r);
+      if(have.has(k)){skipped++;return}
+      have.add(k);
+      arr.push(isW?{name:r.name,code:r.code,unit:r.unit,method:r.method,grade:r.grade,dia:r.dia,thick:r.thick,valid:r.valid}:{name:r.name,unit:r.unit});
+      added++;
+    });
+  }
+  persist();closeSheet('impScrim');wSearch='';fSearch='';reopen(renderPanel);scheduleRender();
+  toast('Импортировано: '+added+(skipped?' · пропущено повторов: '+skipped:''),'',{label:'Отменить',fn:()=>{if(isW)S.welders=prev;else S.fittersDir=prev;reopen(renderPanel);scheduleRender()}});
+}
+/* ── service worker / офлайн ── */
+const SW_VERSION='weld-shell-v21';
+const SW_SRC=`/* Схема сварных соединений — офлайн-оболочка */
+const VERSION='${SW_VERSION}';
+const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',e=>{
+  e.waitUntil((async()=>{
+    const c=await caches.open(VERSION);
+    await Promise.all(SHELL.map(async u=>{try{await c.add(new Request(u,{cache:'reload'}))}catch(_){}}));
+    self.skipWaiting();
+  })());
+});
+self.addEventListener('activate',e=>{
+  e.waitUntil((async()=>{
+    const keys=await caches.keys();
+    await Promise.all(keys.filter(k=>k!==VERSION).map(k=>caches.delete(k)));
+    await self.clients.claim();
+  })());
+});
+self.addEventListener('message',e=>{
+  const d=e.data||{};
+  if(d.type==='SKIP_WAITING')self.skipWaiting();
+  if(d.type==='CLEAR')e.waitUntil(caches.delete(VERSION));
+});
+self.addEventListener('fetch',e=>{
+  const req=e.request;
+  if(req.method!=='GET')return;
+  const url=new URL(req.url);
+  if(req.mode==='navigate'){
+    e.respondWith((async()=>{
+      try{const net=await fetch(req);const c=await caches.open(VERSION);c.put('./index.html',net.clone());return net}
+      catch(_){const c=await caches.open(VERSION);return (await c.match('./index.html'))||(await c.match('./'))||new Response('<h1>Офлайн: оболочка не закэширована</h1>',{headers:{'Content-Type':'text/html;charset=utf-8'}})}
+    })());
+    return;
+  }
+  const same=url.origin===self.location.origin;
+  e.respondWith((async()=>{
+    const c=await caches.open(VERSION);
+    const hit=await c.match(req);
+    if(hit){if(same)fetch(req).then(r=>{if(r&&r.ok)c.put(req,r.clone())}).catch(()=>{});return hit}
+    try{const net=await fetch(req);if(net&&(net.ok||net.type==='opaque'))c.put(req,net.clone());return net}
+    catch(_){return new Response('',{status:504,statusText:'offline'})}
+  })());
+});
+`;
+function manifestJSON(){
+  return JSON.stringify({
+    name:'Схема сварных соединений',short_name:'Сварные соединения',
+    description:'Монтажные схемы сварных соединений трубопроводов. Данные хранятся только на устройстве.',
+    lang:'ru',start_url:'./',scope:'./',display:'standalone',orientation:'any',
+    background_color:'#F3F9FE',theme_color:'#00549D',categories:['productivity','utilities'],
+    icons:[{src:'./icon-192.png',sizes:'192x192',type:'image/png',purpose:'any'},{src:'./icon-512.png',sizes:'512x512',type:'image/png',purpose:'any'},{src:'./icon-512.png',sizes:'512x512',type:'image/png',purpose:'maskable'}]
+  },null,2);
+}
+function iconCanvas(px){
+  const c=document.createElement('canvas');c.width=c.height=px;const x=c.getContext('2d');
+  const gr=x.createLinearGradient(0,0,px,px);gr.addColorStop(0,'#003A70');gr.addColorStop(.55,'#0079C2');gr.addColorStop(1,'#29ABE2');
+  x.fillStyle=gr;x.fillRect(0,0,px,px);
+  x.strokeStyle='rgba(255,255,255,.16)';x.lineWidth=px*.012;
+  for(let i=1;i<6;i++){x.beginPath();x.moveTo(0,px*i/6);x.lineTo(px,px*i/6);x.stroke();x.beginPath();x.moveTo(px*i/6,0);x.lineTo(px*i/6,px);x.stroke()}
+  x.strokeStyle='#fff';x.lineWidth=px*.115;x.lineCap='butt';
+  x.beginPath();x.moveTo(px*.33,px*.82);x.lineTo(px*.33,px*.27);x.lineTo(px*.70,px*.27);x.stroke();
+  x.fillStyle='#7FC4EF';x.beginPath();x.ellipse(px*.665,px*.205,px*.135,px*.068,-.35,0,Math.PI*2);x.fill();
+  x.strokeStyle='#FF9A1F';x.lineWidth=px*.045;x.beginPath();x.arc(px*.70,px*.70,px*.14,0,Math.PI*2);x.stroke();
+  x.beginPath();x.moveTo(px*.70,px*.56);x.lineTo(px*.70,px*.84);x.moveTo(px*.56,px*.70);x.lineTo(px*.84,px*.70);x.stroke();
+  return c;
+}
+function iconBlob(px){return new Promise(res=>iconCanvas(px).toBlob(b=>res(b),'image/png'))}
+function appHTML(){
+  const clone=document.documentElement.cloneNode(true);
+  ['phoneScrim','impScrim','detScrim'].forEach(id=>{const n=clone.querySelector('#'+id);if(n)n.classList.remove('on')});
+  ['#panel','#paper','#toasts','#impBody','#detBody'].forEach(s=>{const n=clone.querySelector(s);if(n)n.innerHTML=''});
+  const tr=clone.querySelector('#pTestRes');if(tr)tr.innerHTML='<div class="empty">Проверка ещё не запускалась</div>';
+  const tb=clone.querySelector('#toolsBody');if(tb){tb.style.maxHeight='';tb.style.transition=''}
+  const tl=clone.querySelector('#tools');if(tl)tl.classList.remove('dragging');
+  clone.querySelectorAll('link[rel="manifest"],link[rel="apple-touch-icon"],link[rel="icon"]').forEach(n=>n.remove());
+  const head=clone.querySelector('head');
+  if(head){
+    [['manifest','./manifest.webmanifest'],['apple-touch-icon','./icon-192.png'],['icon','./icon-192.png']].forEach(([r,h])=>{
+      const l=document.createElement('link');l.setAttribute('rel',r);l.setAttribute('href',h);head.appendChild(l)});
+  }
+  return '<!DOCTYPE html>\n'+clone.outerHTML;
+}
+let swReg=null,swState='none';
+async function cacheCount(){try{const c=await caches.open(SW_VERSION);return (await c.keys()).length}catch(e){return 0}}
+async function refreshNet(){
+  const on=navigator.onLine,b=$('#netBadge'),t=$('#netTxt');
+  let cls='',txt='';
+  if(location.protocol==='file:'){cls='ready';txt='ЛОКАЛЬНЫЙ ФАЙЛ'}
+  else if(swState==='active'){cls=on?'ready':'off';txt=on?'ОФЛАЙН ГОТОВ':'ОФЛАЙН · РАБОТАЕМ'}
+  else{cls=on?'':'off';txt=on?'НУЖЕН sw.js':'НЕТ СЕТИ'}
+  b.className='netbadge '+cls;t.textContent=txt;
+  const sn=$('#stNet'),ss=$('#stSw'),sc=$('#stCache');
+  if(sn)sn.textContent=on?'онлайн':'офлайн';
+  if(ss)ss.textContent=swState==='active'?'активен':(swState==='waiting'?'обновление':(location.protocol==='file:'?'не нужен':'нет'));
+  if(sc)sc.textContent=await cacheCount();
+  const note=$('#swNote');
+  if(note){
+    if(location.protocol==='file:')note.innerHTML='Файл открыт локально — приложение уже работает без сети. Для установки на телефон разместите комплект на хостинге.';
+    else if(swState==='active')note.innerHTML='Оболочка закэширована. Приложение запускается и работает без интернета.';
+    else note.innerHTML='Рядом с <code>index.html</code> должен лежать <code>sw.js</code>. Скачайте комплект, положите файлы в одну папку и нажмите «Подключить офлайн».';
+  }
+  const up=$('#pSwUpd');if(up)up.disabled=!(swReg&&swReg.waiting);
+}
+async function registerSW(silent){
+  if(!('serviceWorker' in navigator)){swState='none';refreshNet();if(!silent)toast('Браузер не поддерживает Service Worker','warn');return}
+  if(!/^https?:$/.test(location.protocol)){swState='none';refreshNet();if(!silent)toast('Офлайн уже работает: файл открыт локально','warn');return}
+  try{
+    swReg=await navigator.serviceWorker.register('./sw.js',{scope:'./'});
+    swState=navigator.serviceWorker.controller?'active':(swReg.waiting?'waiting':'active');
+    swReg.addEventListener('updatefound',()=>{
+      const nw=swReg.installing;if(!nw)return;
+      nw.addEventListener('statechange',()=>{
+        if(nw.state==='installed'&&navigator.serviceWorker.controller){swState='waiting';refreshNet();toast('Доступна новая версия оболочки','',{label:'Обновить',fn:applyUpdate})}
+        if(nw.state==='activated'){swState='active';refreshNet()}
+      });
+    });
+    await navigator.serviceWorker.ready;
+    swState='active';refreshNet();
+    if(!silent)toast('Офлайн-режим подключён');
+  }catch(e){
+    swState='none';refreshNet();
+    if(!silent)toast('sw.js не найден рядом с index.html','warn',{label:'Комплект',fn:()=>openSheet('phoneScrim')});
+  }
+}
+function applyUpdate(){if(swReg&&swReg.waiting){swReg.waiting.postMessage({type:'SKIP_WAITING'});toast('Обновляю оболочку…')}else toast('Обновлений нет','warn')}
+if(navigator.serviceWorker)navigator.serviceWorker.addEventListener('controllerchange',()=>{swState='active';refreshNet();setTimeout(()=>location.reload(),400)});
+window.addEventListener('online',refreshNet);window.addEventListener('offline',refreshNet);
+$('#netBadge').addEventListener('click',()=>{openSheet('phoneScrim');refreshNet()});
+$('#btnPhone').addEventListener('click',()=>{openSheet('phoneScrim');refreshNet()});
+$('#pSwReg').addEventListener('click',()=>registerSW(false));
+$('#pSwUpd').addEventListener('click',applyUpdate);
+$('#pSwClear').addEventListener('click',async()=>{
+  try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)));
+    if(navigator.serviceWorker&&navigator.serviceWorker.controller)navigator.serviceWorker.controller.postMessage({type:'CLEAR'});
+    toast('Кэш очищен','warn');refreshNet()}catch(e){toast('Кэш недоступен','warn')}
+});
+$('#dlSw').addEventListener('click',()=>{dl(new Blob([SW_SRC],{type:'text/javascript;charset=utf-8'}),'sw.js');toast('sw.js сохранён')});
+$('#dlMan').addEventListener('click',()=>{dl(new Blob([manifestJSON()],{type:'application/manifest+json;charset=utf-8'}),'manifest.webmanifest');toast('manifest сохранён')});
+$('#dlApp').addEventListener('click',()=>{dl(new Blob([appHTML()],{type:'text/html;charset=utf-8'}),'index.html');toast('index.html сохранён')});
+$('#dlIcons').addEventListener('click',async()=>{dl(await iconBlob(192),'icon-192.png');setTimeout(async()=>dl(await iconBlob(512),'icon-512.png'),420);toast('Иконки сохранены')});
+$('#dlBundle').addEventListener('click',async()=>{
+  toast('Собираю комплект…');
+  const files=[['index.html',new Blob([appHTML()],{type:'text/html;charset=utf-8'})],
+    ['sw.js',new Blob([SW_SRC],{type:'text/javascript;charset=utf-8'})],
+    ['manifest.webmanifest',new Blob([manifestJSON()],{type:'application/manifest+json;charset=utf-8'})],
+    ['icon-192.png',await iconBlob(192)],['icon-512.png',await iconBlob(512)]];
+  files.forEach((f,i)=>setTimeout(()=>dl(f[1],f[0]),i*450));
+  setTimeout(()=>toast('Комплект из 5 файлов сохранён'),files.length*450+200);
+});
+$('#pShare').addEventListener('click',async()=>{
+  const f=new File([appHTML()],'Схема_сварных_соединений.html',{type:'text/html'});
+  try{
+    if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Схема сварных соединений'});toast('Файл отправлен');return}
+    dl(new Blob([appHTML()],{type:'text/html;charset=utf-8'}),'Схема_сварных_соединений.html');toast('Поделиться недоступно — файл скачан','warn');
+  }catch(e){if(e&&e.name!=='AbortError'){dl(new Blob([appHTML()],{type:'text/html;charset=utf-8'}),'Схема_сварных_соединений.html');toast('Файл скачан','warn')}}
+});
+let installEvt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e});
+$('#pInstall').addEventListener('click',async()=>{
+  if(installEvt){installEvt.prompt();const r=await installEvt.userChoice;installEvt=null;toast(r&&r.outcome==='accepted'?'Ярлык добавлен':'Установка отменена',r&&r.outcome==='accepted'?'':'warn');return}
+  toast(/iPad|iPhone|iPod/.test(navigator.userAgent)?'Safari: «Поделиться» → «На экран Домой»':'Меню ⋮ → «Установить приложение»','warn');
+});
+$('#pTest').addEventListener('click',()=>{
+  const box=$('#pTestRes');box.innerHTML='';
+  const keep=S,rows=[],cases=[];
+  cases.push({n:'Захлёст · 2 стыка',m:'spool'});
+  cases.push({n:'Деталь + Деталь · труба+труба',m:'pair',k:['pipe','pipe']});
+  cases.push({n:'Отвод 90° впереди + труба',m:'pair',k:['bend','pipe'],a:90,d:'down'});
+  cases.push({n:'Труба + отвод 45° вниз',m:'pair',k:['pipe','bend'],a:45,d:'down'});
+  cases.push({n:'Труба + отвод 90° вверх',m:'pair',k:['pipe','bend'],a:90,d:'up'});
+  cases.push({n:'Труба + заглушка',m:'pair',k:['pipe','cap']});
+  ['up','down','left','right'].forEach(dir=>{[1,2,3].forEach(cnt=>cases.push({n:'Тройник '+{up:'вверх',down:'вниз',left:'влево',right:'вправо'}[dir]+' · '+cnt+' стык(а)',m:'tee',dir,cnt}))});
+  let pass=0;
+  cases.forEach(c=>{
+    const t=normalize(JSON.parse(JSON.stringify(keep)));
+    t.mode=c.m;
+    if(c.k){t.elements[0].kind=c.k[0];t.elements[1].kind=c.k[1];if(c.a){t.elements[0].angle=c.a;t.elements[1].angle=c.a}if(c.d){t.elements[0].dir=c.d;t.elements[1].dir=c.d}}
+    if(c.dir)t.tee.dir=c.dir;
+    if(c.cnt)t.tee.welds=TEE_WELDS.map(w=>w.k).slice(0,c.cnt);
+    S=t;let ok=true,note='';
+    try{const d=buildDoc(t,true);
+      if(/NaN|Infinity|undefined/.test(d.svg)){ok=false;note='некорректные координаты'}
+      else if(d.w<200||d.h<200){ok=false;note='пустой лист'}
+      else note=d.w+'×'+d.h;
+    }catch(err){ok=false;note=String(err.message||err).slice(0,48)}
+    if(ok)pass++;
+    rows.push('<div class="tline '+(ok?'ok':'bad')+'"><span class="d"></span><span>'+esc(c.n)+'</span><span class="r">'+esc(ok?'OK · '+note:note)+'</span></div>');
+  });
+  S=keep;
+  box.innerHTML='<div class="tline '+(pass===cases.length?'ok':'bad')+'" style="border-width:2px"><span class="d"></span><b>Пройдено '+pass+' из '+cases.length+'</b><span class="r">'+(pass===cases.length?'ВСЁ ЧИСТО':'ЕСТЬ ОШИБКИ')+'</span></div>'+rows.join('');
+  syncArrays();renderDoc();refreshMinis();
+  toast(pass===cases.length?'Самотест: все '+cases.length+' конфигураций корректны':'Самотест нашёл проблемы: '+(cases.length-pass),pass===cases.length?'':'err');
+});
+(function injectIcons(){
+  try{
+    const i192=iconCanvas(192).toDataURL('image/png');
+    const a=document.createElement('link');a.rel='apple-touch-icon';a.href=i192;document.head.appendChild(a);
+    const f=document.createElement('link');f.rel='icon';f.href=i192;document.head.appendChild(f);
+    if(/^https?:$/.test(location.protocol)){
+      const ml=document.createElement('link');ml.rel='manifest';ml.href='data:application/manifest+json;charset=utf-8,'+encodeURIComponent(manifestJSON());document.head.appendChild(ml);
+    }
+  }catch(e){}
+})();
+applyTheme();syncArrays();renderPanel();syncTools();renderDoc();
+paintTools();sizeTools(false);
+setTimeout(()=>{fitZoom();sizeTools(false)},80);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{renderDoc();refreshMinis();sizeTools(false)});
+refreshNet();registerSW(true);
+if(purged)setTimeout(()=>toast('Удалено старых записей кэша со списками сотрудников: '+purged,'warn'),900);
+if(!S.welders.length)setTimeout(()=>toast('Справочники пусты — импортируйте свой реестр Excel','',{label:'Импорт',fn:()=>openImport('welders')}),1500);
+</script>
+
+</body></html>
